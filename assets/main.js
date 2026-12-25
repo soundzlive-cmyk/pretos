@@ -264,3 +264,51 @@ if (insideSlides) {
   pauseBtn.addEventListener('click', () => setPlaying(timer === null));
   setPlaying(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
 }
+
+// Home page storefront: afternoon, then night with the lights and TVs on for a minute, then back.
+const heroPhoto = document.getElementById('heroPhoto');
+if (heroPhoto) {
+  const heroPause = heroPhoto.querySelector('.hero-pause');
+  // Each step: classes to set, then how long to wait (fade time plus hold time, in ms).
+  const steps = [
+    ['', 6000 + 20000],
+    ['night', 6000],
+    ['night lit', 2000 + 60000],
+    ['night', 2000]
+  ];
+  let step = 0;
+  let sceneTimer = null;
+
+  const showStep = (index) => {
+    step = index % steps.length;
+    const [classes, wait] = steps[step];
+    heroPhoto.classList.toggle('night', classes.includes('night'));
+    heroPhoto.classList.toggle('lit', classes.includes('lit'));
+    sceneTimer = setTimeout(() => showStep(step + 1), wait);
+  };
+  const setScenePlaying = (playing) => {
+    clearTimeout(sceneTimer);
+    heroPhoto.classList.toggle('paused', !playing);
+    heroPause.setAttribute('aria-label', playing ? 'Pause day and night change' : 'Play day and night change');
+    if (playing) showStep(step + 1);
+  };
+
+  // The night photos load after the page, so they never slow down the first view.
+  const addScene = (name) => {
+    const img = new Image();
+    img.src = `assets/home-storefront-${name}.webp`;
+    img.alt = '';
+    img.className = `hero-scene hero-${name}`;
+    return img.decode().then(() => img);
+  };
+  const startScenes = () => Promise.all([addScene('dusk'), addScene('night')]).then((scenes) => {
+    heroPause.before(...scenes);
+    heroPause.hidden = false;
+    let playing = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    heroPause.addEventListener('click', () => { playing = !playing; setScenePlaying(playing); });
+    if (playing) sceneTimer = setTimeout(() => showStep(1), 6000);
+    else setScenePlaying(false);
+  }).catch(() => {}); // Without the night photos the afternoon photo simply stays.
+  if (document.readyState === 'complete') startScenes();
+  else window.addEventListener('load', startScenes);
+}

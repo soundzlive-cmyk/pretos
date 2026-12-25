@@ -4,6 +4,15 @@
 .hero-photo{position:relative; height:clamp(min(290px,68svh),41vw,68svh);}
 .hero-photo img{width:100%; height:100%; object-fit:cover; object-position:50% 45%;}
 .hero-photo::after{content:''; position:absolute; inset:84% 0 -1px; background:linear-gradient(transparent,var(--black));}
+.hero-photo .hero-scene{position:absolute; inset:0; opacity:0;}
+.hero-dusk{transition:opacity 6s ease-in-out;}
+.hero-night{transition:opacity 2s ease-in-out;}
+.hero-photo.night .hero-dusk,.hero-photo.lit .hero-night{opacity:1;}
+.hero-pause{position:absolute; z-index:3; top:10px; right:10px; display:grid; place-items:center; width:44px; height:44px; padding:0; border:0; border-radius:50%; background:rgba(5,5,5,.6); cursor:pointer;}
+.hero-pause[hidden]{display:none;}
+.hero-pause svg{width:20px; height:20px; fill:var(--gold);}
+.hero-pause .i-play,.hero-photo.paused .i-pause{display:none;}
+.hero-photo.paused .i-play{display:block;}
 .hero-text{position:relative; z-index:2; margin-top:clamp(-84px,-4.9vw,-34px); padding:0 var(--gutter) clamp(28px,2.6vw,44px);}
 .hero h1{font:600 clamp(2.5rem,6vw,5.9rem)/1 var(--serif); letter-spacing:-.02em; text-shadow:0 3px 14px rgba(0,0,0,.85);}
 .hero h1 .script{display:block; width:max-content; max-width:100%; margin:-.1em auto 0; font-size:1.62em; line-height:.86; letter-spacing:0; padding-inline:.1em;}
