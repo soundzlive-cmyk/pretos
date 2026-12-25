@@ -79,8 +79,8 @@ if (modal) {
     reserveForm.addEventListener('submit', (e) => {
       e.preventDefault();
       modal.querySelector('.modal-card').innerHTML =
-        '<h3>Request Sent!</h3><p>Thank you — we\'ll confirm your reservation shortly by phone.</p>';
-      setTimeout(closeModal, 1800);
+        '<h3>Please Call to Reserve</h3><p>Online requests aren\'t available yet. Please call us at (508) 437-6900.</p>';
+      setTimeout(closeModal, 6000);
     });
   }
 }
@@ -158,7 +158,7 @@ if (contactForm) {
     const msg = document.getElementById('contactFormMsg');
     contactForm.reset();
     if (msg) {
-      msg.textContent = "Message sent! We'll get back to you shortly.";
+      msg.textContent = "Online messages aren't available yet. Please call us at (508) 437-6900.";
       msg.classList.add('show');
     }
   });
@@ -182,7 +182,7 @@ document.querySelectorAll('.newsletter-form').forEach(form => {
     const msg = form.closest('.newsletter').querySelector('.newsletter-msg');
     form.reset();
     if (msg) {
-      msg.textContent = "You're subscribed! Watch your inbox for updates.";
+      msg.textContent = "Online sign-up isn't available yet. Please call us at (508) 437-6900.";
       msg.classList.add('show');
     }
   });
