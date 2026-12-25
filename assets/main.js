@@ -227,3 +227,32 @@ document.querySelectorAll('.newsletter-form').forEach(form => {
     sent: "You're on the list.",
   });
 });
+
+// Home page: rotate the photos of the inside. Visitors can pause or pick one.
+const insideSlides = document.getElementById('insideSlides');
+if (insideSlides) {
+  const photos = insideSlides.querySelectorAll('img');
+  const dots = insideSlides.querySelectorAll('.slide-dot');
+  const pauseBtn = insideSlides.querySelector('.slide-pause');
+  let current = 0;
+  let timer = null;
+
+  const show = (index) => {
+    current = index % photos.length;
+    photos.forEach((photo, i) => photo.classList.toggle('on', i === current));
+    dots.forEach((dot, i) => {
+      if (i === current) dot.setAttribute('aria-current', 'true');
+      else dot.removeAttribute('aria-current');
+    });
+  };
+  const setPlaying = (playing) => {
+    clearInterval(timer);
+    timer = playing ? setInterval(() => show(current + 1), 5000) : null;
+    insideSlides.classList.toggle('paused', !playing);
+    pauseBtn.setAttribute('aria-label', playing ? 'Pause photos' : 'Play photos');
+  };
+
+  dots.forEach((dot, i) => dot.addEventListener('click', () => { show(i); setPlaying(false); }));
+  pauseBtn.addEventListener('click', () => setPlaying(timer === null));
+  setPlaying(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+}

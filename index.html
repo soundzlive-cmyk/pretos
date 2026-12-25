@@ -102,10 +102,16 @@
 </section>
 
 <section class="experience">
-  <div class="inside">
-    <img src="assets/inside-main-room.webp" width="765" height="965" alt="Long wooden table leading to the bar at Preto’s Island" loading="lazy">
-    <img src="assets/inside-dining-room.webp" width="428" height="366" alt="Guests dining, with fresh flowers on the tables and the bar behind" loading="lazy">
-    <img src="assets/inside-window-side.webp" width="765" height="1020" alt="Sunlit dining room by the front windows" loading="lazy">
+  <div class="inside" id="insideSlides" role="group" aria-roledescription="slideshow" aria-label="Inside Preto’s Island">
+    <img class="on" src="assets/inside-main-room.webp" width="765" height="965" alt="Long wooden table leading to the bar at Preto’s Island">
+    <img src="assets/inside-dining-room.webp" width="428" height="366" alt="Guests dining, with fresh flowers on the tables and the bar behind">
+    <img src="assets/inside-window-side.webp" width="765" height="1020" alt="Sunlit dining room by the front windows">
+    <div class="slide-controls">
+      <button type="button" class="slide-dot" aria-label="Photo 1 of 3" aria-current="true"></button>
+      <button type="button" class="slide-dot" aria-label="Photo 2 of 3"></button>
+      <button type="button" class="slide-dot" aria-label="Photo 3 of 3"></button>
+      <button type="button" class="slide-pause" aria-label="Pause photos"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="icon-play" d="M8 5l11 7-11 7z"/></svg></button>
+    </div>
   </div>
   <svg class="frond exp-top" viewBox="-20 -230 580 400" aria-hidden="true"><use href="#frond"/></svg>
   <svg class="frond exp-bottom" viewBox="-20 -230 580 400" aria-hidden="true"><use href="#frond"/></svg>
