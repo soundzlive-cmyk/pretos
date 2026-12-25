@@ -372,7 +372,7 @@
   <div class="container">
     <h2>Join the Club &amp; Get Updates on Special Events</h2>
     <form class="newsletter-form">
-      <input type="email" placeholder="Enter your email address" aria-label="Email address" autocomplete="email" required>
+      <input type="email" name="email" placeholder="Enter your email address" aria-label="Email address" autocomplete="email" required>
       <button type="submit" class="btn">Subscribe Now</button>
     </form>
     <p class="newsletter-msg" role="status"></p>
@@ -424,17 +424,19 @@
     <h3>Reserve a Table</h3>
     <p>250 Main St, Brockton, MA · <a href="tel:+15084376900">(508) 437-6900</a></p>
     <form id="reserveForm">
-      <label class="field">Full name<input type="text" autocomplete="name" required></label>
-      <label class="field">Phone number<input type="tel" autocomplete="tel" required></label>
-      <label class="field">Date<input type="date" required></label>
+      <label class="field">Full name<input type="text" name="name" autocomplete="name" required></label>
+      <label class="field">Phone number<input type="tel" name="phone" autocomplete="tel" required></label>
+      <label class="field">Date<input type="date" name="date" required></label>
+      <label class="field">Time<input type="time" name="time" required></label>
       <label class="field">Party size
-        <select required>
+        <select name="party_size" required>
           <option value="" disabled selected>Choose</option>
           <option>1</option><option>2</option><option>3</option><option>4</option>
           <option>5</option><option>6+</option>
         </select>
       </label>
       <button type="submit" class="btn btn-gold">Request Reservation</button>
+      <p class="contact-form-msg" id="reserveFormMsg" role="status"></p>
     </form>
   </div>
 </div>

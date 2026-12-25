@@ -1,3 +1,39 @@
+// Every form on the site goes to one form, called "pretos". Paste its address
+// between the quotes to switch sending on. While it is empty, visitors are asked to call.
+const PRETOS_FORM_URL = '';
+
+const CALL_US = 'Please call us at (508) 437-6900.';
+
+async function sendToPretos(form, type) {
+  const response = await fetch(PRETOS_FORM_URL, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+    body: JSON.stringify({ form: 'pretos', type, ...Object.fromEntries(new FormData(form)) }),
+  });
+  if (!response.ok) throw new Error(`Form service answered ${response.status}`);
+}
+
+// Say "sent" only after the form service has accepted it. If it fails, keep what was typed.
+function connectForm(form, msg, { type, off, sent }) {
+  const button = form.querySelector('[type="submit"]');
+  const say = (text) => { msg.textContent = text; msg.classList.add('show'); };
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!PRETOS_FORM_URL) { say(`${off} ${CALL_US}`); return; }
+    button.disabled = true;
+    say('Sending…');
+    try {
+      await sendToPretos(form, type);
+      form.reset();
+      say(sent);
+    } catch {
+      say(`Sorry, that didn't go through. ${CALL_US}`);
+    } finally {
+      button.disabled = false;
+    }
+  });
+}
+
 // Sticky header shrink
 const header = document.getElementById('siteHeader');
 if (header) {
@@ -76,11 +112,10 @@ if (modal) {
 
   const reserveForm = document.getElementById('reserveForm');
   if (reserveForm) {
-    reserveForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      modal.querySelector('.modal-card').innerHTML =
-        '<h3>Please Call to Reserve</h3><p>Online requests aren\'t available yet. Please call us at (508) 437-6900.</p>';
-      setTimeout(closeModal, 6000);
+    connectForm(reserveForm, document.getElementById('reserveFormMsg'), {
+      type: 'Reservation request',
+      off: "Online requests aren't available yet.",
+      sent: "Request received. Your table isn't confirmed until we call you.",
     });
   }
 }
@@ -153,14 +188,10 @@ if (lightbox) {
 // Contact page: message form
 const contactForm = document.getElementById('contactForm');
 if (contactForm) {
-  contactForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const msg = document.getElementById('contactFormMsg');
-    contactForm.reset();
-    if (msg) {
-      msg.textContent = "Online messages aren't available yet. Please call us at (508) 437-6900.";
-      msg.classList.add('show');
-    }
+  connectForm(contactForm, document.getElementById('contactFormMsg'), {
+    type: 'Message',
+    off: "Online messages aren't available yet.",
+    sent: "Message sent. We'll get back to you soon.",
   });
 }
 
@@ -177,13 +208,9 @@ document.querySelectorAll('.read-more').forEach(btn => {
 
 // Newsletter subscribe forms
 document.querySelectorAll('.newsletter-form').forEach(form => {
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const msg = form.closest('.newsletter').querySelector('.newsletter-msg');
-    form.reset();
-    if (msg) {
-      msg.textContent = "Online sign-up isn't available yet. Please call us at (508) 437-6900.";
-      msg.classList.add('show');
-    }
+  connectForm(form, form.closest('.newsletter').querySelector('.newsletter-msg'), {
+    type: 'Newsletter sign-up',
+    off: "Online sign-up isn't available yet.",
+    sent: "You're on the list.",
   });
 });
