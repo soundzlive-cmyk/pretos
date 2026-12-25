@@ -4,8 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Our Story | Preto's Island</title>
+<meta name="theme-color" content="#0f3d2d">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Gabarito:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
@@ -15,42 +17,41 @@
 <header id="siteHeader">
   <div class="container header-inner">
     <a href="index.html" class="logo" aria-label="Preto's Island home">
-      <svg width="34" height="34" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M32 58V30" stroke="#d9a441" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M32 34c0-10-8-14-16-13 2 9 8 13 16 13z" fill="#d9a441"/>
-        <path d="M32 30c0-11 9-15 18-14-2 10-9 14-18 14z" fill="#d9a441"/>
-        <path d="M32 26c-4-9 1-16 8-19-1 9-3 15-8 19z" fill="#d9a441"/>
-        <path d="M32 27c4-8 0-16-7-19 0 9 2 15 7 19z" fill="#d9a441"/>
-        <path d="M18 58c1-6 6-9 14-9s13 3 14 9" stroke="#d9a441" stroke-width="2.5" stroke-linecap="round"/>
+      <svg width="36" height="36" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+        <path d="M32 58V30M18 58c1-6 6-9 14-9s13 3 14 9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <path d="M32 34c0-10-8-14-16-13 2 9 8 13 16 13zM32 30c0-11 9-15 18-14-2 10-9 14-18 14zM32 26c-4-9 1-16 8-19-1 9-3 15-8 19zM32 27c4-8 0-16-7-19 0 9 2 15 7 19z"/>
       </svg>
       <span class="logo-text">
-        <span class="top">PRETO'S ISLAND</span><br>
-        <span class="sub">CUISINE &amp; BAR</span>
+        <span class="top">Preto's Island</span>
+        <span class="sub">Cuisine &amp; Bar</span>
       </span>
     </a>
 
-    <nav class="main-nav" id="mainNav">
+    <nav class="main-nav" id="mainNav" aria-label="Main">
       <a href="index.html" class="nav-link">Home</a>
       <a href="news.html" class="nav-link">News</a>
-      <a href="about.html" class="nav-link active">About</a>
+      <a href="about.html" class="nav-link active" aria-current="page">About</a>
       <a href="menu.html" class="nav-link">Menu</a>
       <a href="gallery.html" class="nav-link">Photos</a>
       <a href="contact.html" class="nav-link">Contact</a>
     </nav>
 
     <div class="header-actions">
-      <a href="#reserve" class="btn btn-gold" id="reserveBtnHeader">Reserve a Table</a>
-      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu" aria-expanded="false">
+      <a href="#reserve" class="btn btn-primary" id="reserveBtnHeader" aria-label="Reserve a table">Reserve<span class="long">&nbsp;a Table</span></a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu" aria-controls="mainNav" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </div>
 </header>
 
-<section class="page-hero solid">
+<main>
+<section class="page-hero">
   <div class="page-hero-content">
     <h1>Our Story</h1>
-    <div class="divider"></div>
+  </div>
+  <div class="page-hero-media">
+    <img src="assets/live-atmosphere-1.jpg" alt="Cultural artwork on the dining room wall">
   </div>
 </section>
 
@@ -59,63 +60,50 @@
     <div class="about-text">
       <p>Preto's Island Restaurant &amp; Bar is a family owned restaurant that is focused on Cape Verdean cuisine and delivering Caribbean &amp; American dishes with a unique flair.</p>
       <p>We provide a true island experience with our authentic food, signature drinks, and warm hospitality.</p>
-      <a href="gallery.html" class="btn btn-gold">Meet Our Team</a>
+      <a href="gallery.html" class="btn btn-primary">Meet Our Team</a>
     </div>
     <div class="about-image">
-      <img src="assets/about-owners.jpg" alt="Preto's Island owners">
+      <img class="about-room" src="main_room.webp" alt="Long dining table leading to the bar at Preto's Island">
+      <img class="about-owners" src="assets/about-owners.jpg" alt="Preto's Island owners">
     </div>
   </div>
 </section>
 
-<section class="about-values">
-  <div class="container about-values-grid">
-    <div class="about-value">
-      <div class="feature-icon">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14.5 14.2c2.5.4 4.5 2.5 4.5 5.8" stroke-linecap="round"/></svg>
-      </div>
-      <h3>FAMILY OWNED</h3>
+<section class="features">
+  <div class="container features-grid">
+    <div class="feature">
+      <h3>Family Owned</h3>
       <p>With love &amp; passion</p>
     </div>
-    <div class="about-value">
-      <div class="feature-icon">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3h9l4 4v14H6z" stroke-linejoin="round"/><path d="M14 3v5h5M9 12h6M9 15h6M9 18h4"/></svg>
-      </div>
-      <h3>AUTHENTIC RECIPES</h3>
+    <div class="feature">
+      <h3>Authentic Recipes</h3>
       <p>Inspired by our heritage</p>
     </div>
-    <div class="about-value">
-      <div class="feature-icon">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
-      </div>
-      <h3>LOCAL COMMUNITY</h3>
+    <div class="feature">
+      <h3>Local Community</h3>
       <p>Proudly serving Brockton</p>
     </div>
-    <div class="about-value">
-      <div class="feature-icon">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-4.5-9.5-9C1 8 3 4 7 4c2 0 4 1.2 5 3 1-1.8 3-3 5-3 4 0 6 4 4.5 8-2.5 4.5-9.5 9-9.5 9z"/></svg>
-      </div>
-      <h3>MEMORABLE EXPERIENCE</h3>
+    <div class="feature">
+      <h3>Memorable Experience</h3>
       <p>Every visit matters</p>
     </div>
   </div>
 </section>
 
+</main>
+
 <footer id="contact">
   <div class="container footer-grid">
-    <div class="footer">
-      <div class="footer-logo">
-        <svg width="30" height="30" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M32 58V30" stroke="#d9a441" stroke-width="2.5" stroke-linecap="round"/>
-          <path d="M32 34c0-10-8-14-16-13 2 9 8 13 16 13z" fill="#d9a441"/>
-          <path d="M32 30c0-11 9-15 18-14-2 10-9 14-18 14z" fill="#d9a441"/>
-          <path d="M32 26c-4-9 1-16 8-19-1 9-3 15-8 19z" fill="#d9a441"/>
-          <path d="M32 27c4-8 0-16-7-19 0 9 2 15 7 19z" fill="#d9a441"/>
-          <path d="M18 58c1-6 6-9 14-9s13 3 14 9" stroke="#d9a441" stroke-width="2.5" stroke-linecap="round"/>
-        </svg>
-        <span class="logo-text">
-          <span class="top">PRETO'S ISLAND</span><br>
-          <span class="sub">CUISINE &amp; BAR</span>
-        </span>
+    <div>
+      <div class="logo">
+      <svg width="36" height="36" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+        <path d="M32 58V30M18 58c1-6 6-9 14-9s13 3 14 9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <path d="M32 34c0-10-8-14-16-13 2 9 8 13 16 13zM32 30c0-11 9-15 18-14-2 10-9 14-18 14zM32 26c-4-9 1-16 8-19-1 9-3 15-8 19zM32 27c4-8 0-16-7-19 0 9 2 15 7 19z"/>
+      </svg>
+      <span class="logo-text">
+        <span class="top">Preto's Island</span>
+        <span class="sub">Cuisine &amp; Bar</span>
+      </span>
       </div>
       <p class="tag">A celebration of American, Cape Verdean &amp; West Indian cuisine in the heart of Brockton.</p>
       <div class="socials">
@@ -132,7 +120,7 @@
     </div>
 
     <div>
-      <h4>QUICK LINKS</h4>
+      <h4>Quick Links</h4>
       <ul class="links">
         <li><a href="index.html" class="nav-link">Home</a></li>
         <li><a href="news.html" class="nav-link">News</a></li>
@@ -144,14 +132,14 @@
     </div>
 
     <div class="hours">
-      <h4>HOURS</h4>
+      <h4>Hours</h4>
       <p><strong>Sunday - Tuesday</strong>11:00am - 1:00am</p>
       <p><strong>Wednesday</strong>Closed</p>
       <p><strong>Thursday - Saturday</strong>11:00am - 2:00am</p>
     </div>
 
     <div>
-      <h4>CONTACT US</h4>
+      <h4>Contact Us</h4>
       <div class="contact-item">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
         <a href="https://maps.google.com/?q=250+Main+St+Brockton+MA+02302" target="_blank" rel="noopener">250 Main St, Brockton, MA 02302</a>
@@ -173,21 +161,23 @@
   </div>
 </footer>
 
-<div id="reserve-modal">
+<div id="reserve-modal" role="dialog" aria-modal="true" aria-label="Reserve a table">
   <div class="modal-card">
     <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
     <h3>Reserve a Table</h3>
-    <p>250 Main St, Brockton, MA · (508) 437-6900</p>
+    <p>250 Main St, Brockton, MA · <a href="tel:+15084376900">(508) 437-6900</a></p>
     <form id="reserveForm">
-      <input type="text" placeholder="Full name" required>
-      <input type="tel" placeholder="Phone number" required>
-      <input type="date" required>
-      <select required>
-        <option value="" disabled selected>Party size</option>
-        <option>1</option><option>2</option><option>3</option><option>4</option>
-        <option>5</option><option>6+</option>
-      </select>
-      <button type="submit" class="btn btn-gold">Request Reservation</button>
+      <label class="field">Full name<input type="text" autocomplete="name" required></label>
+      <label class="field">Phone number<input type="tel" autocomplete="tel" required></label>
+      <label class="field">Date<input type="date" required></label>
+      <label class="field">Party size
+        <select required>
+          <option value="" disabled selected>Choose</option>
+          <option>1</option><option>2</option><option>3</option><option>4</option>
+          <option>5</option><option>6+</option>
+        </select>
+      </label>
+      <button type="submit" class="btn btn-primary">Request Reservation</button>
     </form>
   </div>
 </div>

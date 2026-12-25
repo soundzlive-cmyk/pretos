@@ -23,6 +23,7 @@ if (hamburger && mainNav && navOverlay) {
     hamburger.setAttribute('aria-expanded', String(isOpen));
   });
   navOverlay.addEventListener('click', closeMenu);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
 }
 
 const navLinks = document.querySelectorAll('.nav-link');
@@ -51,16 +52,27 @@ if (sections.length) {
 // Reserve modal
 const modal = document.getElementById('reserve-modal');
 if (modal) {
-  const openModal = (e) => { e.preventDefault(); modal.classList.add('open'); };
+  let opener = null;
+  const openModal = (e) => {
+    e.preventDefault();
+    opener = e.currentTarget;
+    modal.classList.add('open');
+    modal.querySelector('input')?.focus();
+  };
+  const closeModal = () => {
+    if (!modal.classList.contains('open')) return;
+    modal.classList.remove('open');
+    opener?.focus();
+  };
   const reserveBtnHeader = document.getElementById('reserveBtnHeader');
   const reserveBtnHero = document.getElementById('reserveBtnHero');
   if (reserveBtnHeader) reserveBtnHeader.addEventListener('click', openModal);
   if (reserveBtnHero) reserveBtnHero.addEventListener('click', openModal);
 
   const modalClose = document.getElementById('modalClose');
-  if (modalClose) modalClose.addEventListener('click', () => modal.classList.remove('open'));
-  modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('open'); });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') modal.classList.remove('open'); });
+  if (modalClose) modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
 
   const reserveForm = document.getElementById('reserveForm');
   if (reserveForm) {
@@ -68,7 +80,7 @@ if (modal) {
       e.preventDefault();
       modal.querySelector('.modal-card').innerHTML =
         '<h3>Request Sent!</h3><p>Thank you — we\'ll confirm your reservation shortly by phone.</p>';
-      setTimeout(() => modal.classList.remove('open'), 1800);
+      setTimeout(closeModal, 1800);
     });
   }
 }
@@ -78,6 +90,7 @@ const filterPills = document.querySelectorAll('.filter-pill');
 if (filterPills.length) {
   const sectionHeads = document.querySelectorAll('[data-section-category]');
   const items = document.querySelectorAll('.filterable[data-category]');
+  const filterBar = document.querySelector('.filter-bar');
   filterPills.forEach(pill => {
     pill.addEventListener('click', () => {
       filterPills.forEach(p => p.classList.remove('active'));
@@ -96,6 +109,15 @@ if (filterPills.length) {
         const show = cat === 'all' || cat === item.dataset.category;
         item.style.display = show ? '' : 'none';
       });
+
+      // If the reader is far down the list, bring them back to its start
+      let first = filterBar?.nextElementSibling;
+      while (first && first.style.display === 'none') first = first.nextElementSibling;
+      if (first) {
+        const barBottom = filterBar.getBoundingClientRect().bottom;
+        const top = first.getBoundingClientRect().top;
+        if (top < barBottom) window.scrollBy({ top: top - barBottom });
+      }
     });
   });
 }
@@ -149,6 +171,7 @@ document.querySelectorAll('.read-more').forEach(btn => {
     const more = card.querySelector('.more-text');
     const isOpen = more.classList.toggle('open');
     btn.textContent = isOpen ? 'Read Less' : 'Read More';
+    btn.setAttribute('aria-expanded', String(isOpen));
   });
 });
 
@@ -156,7 +179,7 @@ document.querySelectorAll('.read-more').forEach(btn => {
 document.querySelectorAll('.newsletter-form').forEach(form => {
   form.addEventListener('submit', (e) => {
     e.preventDefault();
-    const msg = form.parentElement.querySelector('.newsletter-msg');
+    const msg = form.closest('.newsletter').querySelector('.newsletter-msg');
     form.reset();
     if (msg) {
       msg.textContent = "You're subscribed! Watch your inbox for updates.";
