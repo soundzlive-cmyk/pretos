@@ -2,16 +2,16 @@
 // PRETOS_FORM_URL is that form's address ending in /formResponse. While it is
 // empty, visitors are asked to call. PRETOS_QUESTIONS gives the id of each
 // Google Form question; if a question is deleted and re-added, its id changes.
-const PRETOS_FORM_URL = '';
+const PRETOS_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSd2OYng4NtfQeqhQO7Iah4TlAG3KktYBv48VqE5YBOlsrDseA/formResponse';
 const PRETOS_QUESTIONS = {
-  type: '',
-  name: '',
-  phone: '',
-  email: '',
-  date: '',
-  time: '',
-  party_size: '',
-  message: '',
+  type: 'entry.1569064173',
+  name: 'entry.1211049379',
+  phone: 'entry.1772343188',
+  email: 'entry.1400827691',
+  date: 'entry.1254283760',
+  time: 'entry.742031886',
+  party_size: 'entry.1339810442',
+  message: 'entry.1351711712',
 };
 
 const CALL_US = 'Please call us at (508) 437-6900.';
