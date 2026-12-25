@@ -55,29 +55,31 @@ if (header) {
   });
 }
 
-// Mobile menu toggle
+// Mobile menu. It stays open until the visitor taps the X, picks a page or presses Escape.
 const hamburger = document.getElementById('hamburgerBtn');
 const mainNav = document.getElementById('mainNav');
 const navOverlay = document.getElementById('navOverlay');
-function closeMenu(){
-  if (!mainNav) return;
-  mainNav.classList.remove('open');
-  navOverlay.classList.remove('open');
-  hamburger.setAttribute('aria-expanded','false');
+let menuChangedAt = -Infinity;
+function setMenu(open) {
+  if (!hamburger || !mainNav || !navOverlay) return;
+  mainNav.classList.toggle('open', open);
+  navOverlay.classList.toggle('open', open);
+  document.body.classList.toggle('menu-open', open);
+  hamburger.setAttribute('aria-expanded', String(open));
 }
-if (hamburger && mainNav && navOverlay) {
-  hamburger.addEventListener('click', () => {
-    const isOpen = mainNav.classList.toggle('open');
-    navOverlay.classList.toggle('open', isOpen);
-    hamburger.setAttribute('aria-expanded', String(isOpen));
+if (hamburger) {
+  hamburger.addEventListener('click', (e) => {
+    // A double tap must not open the menu and close it again
+    if (e.timeStamp - menuChangedAt < 400) return;
+    menuChangedAt = e.timeStamp;
+    setMenu(!mainNav.classList.contains('open'));
   });
-  navOverlay.addEventListener('click', closeMenu);
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
 }
 
 const navLinks = document.querySelectorAll('.nav-link');
 navLinks.forEach(link => {
-  link.addEventListener('click', () => closeMenu());
+  link.addEventListener('click', () => setMenu(false));
 });
 
 // Active nav link on scroll (IntersectionObserver) — only meaningful on pages
