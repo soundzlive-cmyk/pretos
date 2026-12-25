@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Menu | Preto's Island</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div class="nav-overlay" id="navOverlay"></div>
+
+<header id="siteHeader">
+  <div class="container header-inner">
+    <a href="index.html" class="logo" aria-label="Preto's Island home">
+      <svg width="34" height="34" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M32 58V30" stroke="#d9a441" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M32 34c0-10-8-14-16-13 2 9 8 13 16 13z" fill="#d9a441"/>
+        <path d="M32 30c0-11 9-15 18-14-2 10-9 14-18 14z" fill="#d9a441"/>
+        <path d="M32 26c-4-9 1-16 8-19-1 9-3 15-8 19z" fill="#d9a441"/>
+        <path d="M32 27c4-8 0-16-7-19 0 9 2 15 7 19z" fill="#d9a441"/>
+        <path d="M18 58c1-6 6-9 14-9s13 3 14 9" stroke="#d9a441" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <span class="logo-text">
+        <span class="top">PRETO'S ISLAND</span><br>
+        <span class="sub">CUISINE &amp; BAR</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="news.html" class="nav-link">News</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="menu.html" class="nav-link active">Menu</a>
+      <a href="gallery.html" class="nav-link">Photos</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#reserve" class="btn btn-gold" id="reserveBtnHeader">Reserve a Table</a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero video" id="menu-top">
+  <video class="page-hero-video" autoplay muted loop playsinline poster="assets/hero-food.jpg">
+    <source src="assets/menu-cooking.mp4" type="video/mp4">
+  </video>
+  <div class="page-hero-content">
+    <h1>Our Menu</h1>
+    <div class="divider"></div>
+  </div>
+</section>
+
+<section class="menu-intro">
+  <div class="container">
+    <span class="script">Cuisine</span>
+    <h2>AMERICAN. CAPE VERDEAN. WEST INDIAN.</h2>
+  </div>
+</section>
+
+<section class="menu-section">
+  <div class="container">
+    <div class="menu-section-head">
+      <h3>Chef's Favorites</h3>
+    </div>
+    <div class="menu-items cols-3">
+      <div class="menu-item">
+        <img src="assets/gallery-1.jpg" alt="Grilled appetizer platter">
+        <div class="menu-item-row"><h4>Grilled Appetizer Platter</h4></div>
+      </div>
+      <div class="menu-item">
+        <img src="assets/hero-food.jpg" alt="Island-spiced shrimp dish" style="object-position:center 88%;">
+        <div class="menu-item-row"><h4>Island-Spiced Shrimp</h4></div>
+      </div>
+      <div class="menu-item">
+        <img src="assets/gallery-3.jpg" alt="Braised short rib entrée">
+        <div class="menu-item-row"><h4>Braised Short Rib</h4></div>
+      </div>
+    </div>
+    <p class="menu-favorites-note">A preview of guest favorites — see our full menu below.</p>
+  </div>
+</section>
+
+<section class="menu-intro menu-full">
+  <div class="container">
+    <div class="menu-filters">
+      <button class="filter-pill active" data-filter="all">All</button>
+      <button class="filter-pill" data-filter="aperitivos">Aperitivos</button>
+      <button class="filter-pill" data-filter="sopa">Sopa</button>
+      <button class="filter-pill" data-filter="de-terra">De Terra</button>
+      <button class="filter-pill" data-filter="de-mar">De Mar</button>
+      <button class="filter-pill" data-filter="brunch">Brunch</button>
+      <button class="filter-pill" data-filter="desserts">Desserts</button>
+      <button class="filter-pill" data-filter="drinks">Drinks</button>
+    </div>
+  </div>
+</section>
+
+<section class="menu-section" data-section-category="aperitivos">
+  <div class="container">
+    <div class="menu-section-head"><h3>Aperitivos <span style="font-size:0.65em; color:#999; font-weight:400;">/ Appetizers</span></h3></div>
+    <div class="menu-list">
+      <div class="menu-list-row"><span class="name">Manolroca</span><span class="price">$7.00</span></div>
+      <div class="menu-list-row"><span class="name">Picadinho de Carne com Mandioca<span class="translation">Chopped Meat with Yuca</span></span><span class="price">$10.00</span></div>
+      <div class="menu-list-row"><span class="name">Rissóis de Camarão<span class="translation">Shrimp Fritter (6)</span></span><span class="price">$15.00</span></div>
+      <div class="menu-list-row"><span class="name">Asas de Galinha<span class="translation">Fried Chicken Wings (7)</span></span><span class="price">$8.00</span></div>
+      <div class="menu-list-row"><span class="name">Pincho<span class="translation">Shish Kabob (each)</span></span><span class="price">$3.00</span></div>
+      <div class="menu-list-row"><span class="name">Orelha de Porco<span class="translation">Pig Ear</span></span><span class="price">$6.00</span></div>
+      <div class="menu-list-row"><span class="name">Arroz e Batata<span class="translation">Rice &amp; Potato</span></span><span class="price">$11.00</span></div>
+      <div class="menu-list-row"><span class="name">Camarão<span class="translation">Sautéed Shrimp</span></span><span class="price">$14.00</span></div>
+      <div class="menu-list-row"><span class="name">Dosa de Batata e Ovo<span class="translation">Sweet Potato &amp; Eggs</span></span><span class="price">$7.00</span></div>
+      <div class="menu-list-row"><span class="name">Scalope<span class="translation">Scallops</span></span><span class="price">$20.00</span></div>
+      <div class="menu-list-row"><span class="name">Rabo Lagosta<span class="translation">Lobster Tail</span></span><span class="price">Mkt. Price</span></div>
+      <div class="menu-list-row"><span class="name">Polvo Inteiro<span class="translation">Whole Octopus</span></span><span class="price">$24.00</span></div>
+      <div class="menu-list-row"><span class="name">Polvo Grelhado ou Estofado<span class="translation">Grilled &amp; Stewed Octopus</span></span><span class="price">$15.00</span></div>
+      <div class="menu-list-row"><span class="name">Polvo e Batata<span class="translation">Octopus &amp; Potatoes</span></span><span class="price">$20.00</span></div>
+      <div class="menu-list-row"><span class="name">Pasteis de Bacalhau<span class="translation">Cod Fish Fritters (6)</span></span><span class="price">$15.00</span></div>
+      <div class="menu-list-row"><span class="name">Buzio<span class="translation">Conch</span></span><span class="price">$17.00</span></div>
+      <div class="menu-list-row"><span class="name">Isca e Batata<span class="translation">Liver &amp; Potatoes</span></span><span class="price">$13.00</span></div>
+      <div class="menu-list-row"><span class="name">Frango Grelhado<span class="translation">Grilled Chicken</span></span><span class="price">$7.00</span></div>
+      <div class="menu-list-row"><span class="name">Isca e Mandioca<span class="translation">Liver &amp; Yuca</span></span><span class="price">$13.00</span></div>
+      <div class="menu-list-row"><span class="name">Mix Polvo e Camarão<span class="translation">Octopus &amp; Shrimp Mix — 1/2</span></span><span class="price">$16.00</span></div>
+      <div class="menu-list-row"><span class="name">Mix Polvo e Camarão<span class="translation">Octopus &amp; Shrimp Mix — 1/1</span></span><span class="price">$32.00</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu-section" data-section-category="sopa">
+  <div class="container">
+    <div class="menu-section-head"><h3>Sopa <span style="font-size:0.65em; color:#999; font-weight:400;">/ Soup</span></h3></div>
+    <div class="menu-list single">
+      <div class="menu-list-row"><span class="name">Vegetable Soup</span><span class="price">$8.00</span></div>
+      <div class="menu-list-row"><span class="name">Canja<span class="translation">Chicken Soup</span></span><span class="price">$6.00</span></div>
+      <div class="menu-list-row"><span class="name">Sopa de Mariscos<span class="translation">Seafood Soup</span></span><span class="price">$14.50</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu-section" data-section-category="de-terra">
+  <div class="container">
+    <div class="menu-section-head"><h3>De Terra <span style="font-size:0.65em; color:#999; font-weight:400;">/ From the Land</span></h3></div>
+    <div class="menu-list">
+      <div class="menu-list-row"><span class="name">Bife com Nata e Cogumelos<span class="translation">Steak in Mushroom Cream Sauce</span></span><span class="price">$18.00</span></div>
+      <div class="menu-list-row"><span class="name">Bife com Pimentos e Cebolada<span class="translation">Steak with Peppers &amp; Onions</span></span><span class="price">$16.00</span></div>
+      <div class="menu-list-row"><span class="name">Costuleta de Porco<span class="translation">Pork Chops</span></span><span class="price">$15.00</span></div>
+      <div class="menu-list-row"><span class="name">Bitoque<span class="translation">Steak &amp; Fried Egg</span></span><span class="price">$15.00</span></div>
+      <div class="menu-list-row"><span class="name">Bitoque Moçambique<span class="translation">Steak in Mozambique Sauce with Fried Egg</span></span><span class="price">$21.00 / $30.00</span></div>
+      <div class="menu-list-row"><span class="name">Frango Grelhado<span class="translation">Grilled Chicken</span></span><span class="price">$17.00</span></div>
+      <div class="menu-list-row"><span class="name">Peito de Galinha Grelhado<span class="translation">Grilled Chicken Breast</span></span><span class="price">$15.00</span></div>
+      <div class="menu-list-row"><span class="name">Peito de Galinha com Nata<span class="translation">Chicken Breast with Heavy Cream (+ Shrimp $4.00)</span></span><span class="price">$16.50</span></div>
+      <div class="menu-list-row"><span class="name">Asa de Galinha<span class="translation">Chicken Wing Entrée</span></span><span class="price">$10.00</span></div>
+    </div>
+    <p class="menu-note">All entrées come with rice, and your choice of salad or French fries. Substitutions can be made.</p>
+  </div>
+</section>
+
+<section class="menu-section" data-section-category="de-mar">
+  <div class="container">
+    <div class="menu-section-head"><h3>De Mar <span style="font-size:0.65em; color:#999; font-weight:400;">/ From the Sea</span></h3></div>
+    <div class="menu-list">
+      <div class="menu-list-row"><span class="name">Atum Grelhado<span class="translation">Grilled Tuna</span></span><span class="price">$16.00</span></div>
+      <div class="menu-list-row"><span class="name">Arroz de Mariscos<span class="translation">Seafood Rice</span></span><span class="price">$21.00 / $35.00</span></div>
+      <div class="menu-list-row"><span class="name">Atum Estofado<span class="translation">Stewed Tuna</span></span><span class="price">$15.00</span></div>
+      <div class="menu-list-row"><span class="name">Barriga de Atum<span class="translation">Tuna Belly</span></span><span class="price">$14.00</span></div>
+      <div class="menu-list-row"><span class="name">Bife de Atum com Camarão<span class="translation">Tuna Steak &amp; Shrimp</span></span><span class="price">$23.00</span></div>
+      <div class="menu-list-row"><span class="name">Camarão Grelhado<span class="translation">Grilled Shrimp</span></span><span class="price">$17.50</span></div>
+      <div class="menu-list-row"><span class="name">Camarão Frito com Coco<span class="translation">Coconut Shrimp</span></span><span class="price">$16.00</span></div>
+      <div class="menu-list-row"><span class="name">Camarão à Moçambique<span class="translation">Shrimp in Mozambique Sauce</span></span><span class="price">$18.00</span></div>
+      <div class="menu-list-row"><span class="name">Camarão e Polvo<span class="translation">Shrimp &amp; Octopus</span></span><span class="price">$33.00</span></div>
+      <div class="menu-list-row"><span class="name">Bife com Camarão e Rabo Lagosta<span class="translation">Steak, Shrimp &amp; Lobster Tail</span></span><span class="price">$40.00</span></div>
+      <div class="menu-list-row"><span class="name">Lagosta<span class="translation">Lobster</span></span><span class="price">Mkt. Price</span></div>
+      <div class="menu-list-row"><span class="name">Lagosta e Polvo<span class="translation">Lobster &amp; Octopus</span></span><span class="price">$33.00</span></div>
+      <div class="menu-list-row"><span class="name">Polvo Inteiro<span class="translation">Whole Octopus</span></span><span class="price">$19.00</span></div>
+      <div class="menu-list-row"><span class="name">Polvo Estofado<span class="translation">Stewed Octopus</span></span><span class="price">$19.00</span></div>
+      <div class="menu-list-row"><span class="name">Polvo Grelhado<span class="translation">Grilled Octopus</span></span><span class="price">$19.00</span></div>
+      <div class="menu-list-row"><span class="name">Garoupa<span class="translation">Grouper</span></span><span class="price">$20.00</span></div>
+      <div class="menu-list-row"><span class="name">Sargo<span class="translation">Bream</span></span><span class="price">$15.00</span></div>
+      <div class="menu-list-row"><span class="name">Talapia</span><span class="price">$14.00</span></div>
+      <div class="menu-list-row"><span class="name">Salmão Grelhado<span class="translation">Grilled Salmon</span></span><span class="price">$16.50</span></div>
+      <div class="menu-list-row"><span class="name">Salmão Moçambique<span class="translation">Salmon in Mozambique Sauce (+ Shrimp 1/2 | 1/1)</span></span><span class="price">$21.00 / $27.00</span></div>
+      <div class="menu-list-row"><span class="name">Goraz<span class="translation">Red Snapper</span></span><span class="price">$16.00</span></div>
+      <div class="menu-list-row"><span class="name">Goraz com Camarão<span class="translation">Red Snapper with Shrimp</span></span><span class="price">$20.00</span></div>
+      <div class="menu-list-row"><span class="name">Buzio Estofado<span class="translation">Stewed Conch</span></span><span class="price">$18.00</span></div>
+      <div class="menu-list-row"><span class="name">Bacalhau Grelhado<span class="translation">Grilled Cod Fish</span></span><span class="price">$20.00</span></div>
+      <div class="menu-list-row"><span class="name">Bacalhau Gomes Sá<span class="translation">Cod Fish in Gomes Sá Sauce</span></span><span class="price">$19.00</span></div>
+      <div class="menu-list-row"><span class="name">Bacalhau à Brás<span class="translation">Shredded Cod, Fried Potatoes &amp; Scrambled Eggs</span></span><span class="price">$22.00</span></div>
+      <div class="menu-list-row"><span class="name">Bacalhau com Todos<span class="translation">Cod Fish &amp; Vegetables</span></span><span class="price">$19.00</span></div>
+      <div class="menu-list-row"><span class="name">Bacalhau com Natas<span class="translation">Cod Fish in Cream Sauce</span></span><span class="price">$20.00</span></div>
+      <div class="menu-list-row"><span class="name">Bacalhau Sem Espinha<span class="translation">Boneless Cod Fish</span></span><span class="price">$22.00</span></div>
+      <div class="menu-list-row"><span class="name">Bacalhau Grande</span><span class="price">$40.00</span></div>
+    </div>
+    <p class="menu-note">All entrées come with rice, and your choice of salad or French fries. Substitutions can be made.</p>
+  </div>
+</section>
+
+<section class="menu-section" data-section-category="brunch">
+  <div class="container">
+    <div class="menu-section-head"><h3>Brunch</h3></div>
+    <div class="menu-list single">
+      <div class="menu-list-row"><span class="name">Mimosa</span><span class="price">$22.00</span></div>
+      <div class="menu-list-row"><span class="name">Buffet</span><span class="price">$22.00</span></div>
+      <div class="menu-list-row"><span class="name">Kid's Buffet</span><span class="price">$22.00</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu-section" data-section-category="desserts">
+  <div class="container">
+    <div class="menu-section-head"><h3>Sobremesa <span style="font-size:0.65em; color:#999; font-weight:400;">/ Desserts — $5 each</span></h3></div>
+    <p class="dessert-list">
+      Doce Papaya <span class="translation">/ Sweet Papaya</span><span class="sep">•</span>Doce Leite <span class="translation">/ Sweet Milk</span><span class="sep">•</span>Queijadinhas<span class="sep">•</span>Pudim de Queijo <span class="translation">/ Cheese Pudding</span><span class="sep">•</span>Pudim de Leite <span class="translation">/ Milk Pudding</span><span class="sep">•</span>Sorvete <span class="translation">/ Ice Cream</span><span class="sep">•</span>Bolo de Queijo <span class="translation">/ Cheesecake</span><span class="sep">•</span>Bolos Sortidos <span class="translation">/ Assorted Cakes</span>
+    </p>
+  </div>
+</section>
+
+<section class="menu-section" data-section-category="drinks">
+  <div class="container">
+    <div class="menu-section-head"><h3>Drinks</h3></div>
+
+    <h4 class="menu-subheading">Vinhos / Wine</h4>
+    <div class="menu-list">
+      <div class="menu-list-row"><span class="name">Alamos</span><span class="price">$20.00</span></div>
+      <div class="menu-list-row"><span class="name">Coppola</span><span class="price">$28.00</span></div>
+      <div class="menu-list-row"><span class="name">19 Crime</span><span class="price">$23.00</span></div>
+      <div class="menu-list-row"><span class="name">Bogle</span><span class="price">$25.00</span></div>
+      <div class="menu-list-row"><span class="name">Bertenuda Moscato</span><span class="price">$25.00</span></div>
+      <div class="menu-list-row"><span class="name">Porta da Barca Pequeno</span><span class="price">$12.00</span></div>
+      <div class="menu-list-row"><span class="name">Porta da Barca Grande</span><span class="price">$25.00</span></div>
+      <div class="menu-list-row"><span class="name">Josh Vinho</span><span class="price">$40.00</span></div>
+      <div class="menu-list-row"><span class="name">J. Loir</span><span class="price">$28.00</span></div>
+      <div class="menu-list-row"><span class="name">Vinho Português Pequeno</span><span class="price">$12.00</span></div>
+      <div class="menu-list-row"><span class="name">Vinho Português Grande</span><span class="price">$40.00</span></div>
+      <div class="menu-list-row"><span class="name">Ménage à Trois</span><span class="price">$23.00</span></div>
+      <div class="menu-list-row"><span class="name">Apothic Inferno</span><span class="price">$35.00</span></div>
+      <div class="menu-list-row"><span class="name">Apothic</span><span class="price">$25.00</span></div>
+      <div class="menu-list-row"><span class="name">Vino Porto Shot</span><span class="price">$10.00</span></div>
+      <div class="menu-list-row"><span class="name">Belaire Champagne</span><span class="price">$75.00</span></div>
+      <div class="menu-list-row"><span class="name">Encosto de Perolizes</span><span class="price">$18.00</span></div>
+      <div class="menu-list-row"><span class="name">Tellu's Tawny</span><span class="price">$7.00</span></div>
+      <div class="menu-list-row"><span class="name">Beringer Bros</span><span class="price">$30.00</span></div>
+      <div class="menu-list-row"><span class="name">Quinta da Romaneira</span><span class="price">$40.00</span></div>
+      <div class="menu-list-row"><span class="name">19 Crime Reserva</span><span class="price">$35.00</span></div>
+      <div class="menu-list-row"><span class="name">Gold Label Reserva</span><span class="price">$45.00</span></div>
+      <div class="menu-list-row"><span class="name">Reserve Blue Label</span><span class="price">$40.00</span></div>
+      <div class="menu-list-row"><span class="name">Vinho Chã</span><span class="price">$35.00</span></div>
+      <div class="menu-list-row"><span class="name">Adega de Borba</span><span class="price">$25.00</span></div>
+      <div class="menu-list-row"><span class="name">Adega de Borba 2018</span><span class="price">$30.00</span></div>
+      <div class="menu-list-row"><span class="name">Medalla Real</span><span class="price">$35.00</span></div>
+      <div class="menu-list-row"><span class="name">Copo Vinho <span class="translation">Glass of Wine</span></span><span class="price">$10.00</span></div>
+      <div class="menu-list-row"><span class="name">Santola Pequeno</span><span class="price">$12.00</span></div>
+      <div class="menu-list-row"><span class="name">Santola Grande</span><span class="price">$22.00</span></div>
+      <div class="menu-list-row"><span class="name">Santa Cristina</span><span class="price">$25.00</span></div>
+      <div class="menu-list-row"><span class="name">Marquês de Borba</span><span class="price">$27.00</span></div>
+      <div class="menu-list-row"><span class="name">Chardonnay Vinho</span><span class="price">$20.00</span></div>
+      <div class="menu-list-row"><span class="name">Villa Antinori</span><span class="price">$30.00</span></div>
+    </div>
+
+    <h4 class="menu-subheading">Cervejas / Beers <span class="flat-price">$5 EACH</span></h4>
+    <p class="dessert-list">Becks<span class="sep">•</span>Sagres<span class="sep">•</span>Super Bock<span class="sep">•</span>Heineken<span class="sep">•</span>Budweiser<span class="sep">•</span>Amstel Light</p>
+
+    <h4 class="menu-subheading">Gazosas / Sodas</h4>
+    <div class="menu-list">
+      <div class="menu-list-row"><span class="name">Pepsi</span><span class="price">$3.00</span></div>
+      <div class="menu-list-row"><span class="name">Diet Pepsi</span><span class="price">$3.00</span></div>
+      <div class="menu-list-row"><span class="name">Mountain Dew</span><span class="price">$3.00</span></div>
+      <div class="menu-list-row"><span class="name">Sprite</span><span class="price">$3.00</span></div>
+      <div class="menu-list-row"><span class="name">Ginger Ale</span><span class="price">$3.00</span></div>
+      <div class="menu-list-row"><span class="name">Água <span class="translation">Water</span></span><span class="price">$2.00</span></div>
+      <div class="menu-list-row"><span class="name">Coca Cola</span><span class="price">$3.00</span></div>
+      <div class="menu-list-row"><span class="name">Castelo Water</span><span class="price">$2.50</span></div>
+      <div class="menu-list-row"><span class="name">Diet Coke</span><span class="price">$3.00</span></div>
+      <div class="menu-list-row"><span class="name">Red Bull</span><span class="price">$3.00</span></div>
+      <div class="menu-list-row"><span class="name">Sumol <span class="translation">Orange, Pineapple or Passion Fruit</span></span><span class="price">$3.00</span></div>
+    </div>
+
+    <h4 class="menu-subheading">After Dinner Drinks <span class="flat-price">$3 EACH</span></h4>
+    <p class="dessert-list">Tea / Chá<span class="sep">•</span>Espresso<span class="sep">•</span>Galão <span class="translation">/ Coffee &amp; Milk</span></p>
+
+    <h4 class="menu-subheading">Martinis <span class="flat-price">$15</span></h4>
+    <p class="dessert-list">Blue Raspberry<span class="sep">•</span>Mango<span class="sep">•</span>Apple Cocktail<span class="sep">•</span>Watermelon<span class="sep">•</span>Cranberry Apple</p>
+    <div class="menu-list single">
+      <div class="menu-list-row"><span class="name">Espresso Martini</span><span class="price">$14.00</span></div>
+    </div>
+
+    <h4 class="menu-subheading">Mix Drinks <span class="flat-price">$12</span></h4>
+    <div class="menu-list">
+      <div class="menu-list-row"><span class="name">Passion Fruit Heaven<span class="translation">Malibu, Passion Fruit Rum &amp; Passion Juice</span></span></div>
+      <div class="menu-list-row"><span class="name">Zamble<span class="translation">Dark/Light Rums, Crème de Noyaux, Triple Sec, OJ</span></span></div>
+      <div class="menu-list-row"><span class="name">Whiskey Sour<span class="translation">Whiskey, Lemon Juice</span></span></div>
+      <div class="menu-list-row"><span class="name">Grape Crush<span class="translation">Vodka, Chambord, Lemon Juice</span></span></div>
+      <div class="menu-list-row"><span class="name">Cristal Tequila Sunrise<span class="translation">Tequila, OJ &amp; Grenadine</span></span></div>
+      <div class="menu-list-row"><span class="name">Pearl Harbor<span class="translation">Vodka, Chambord, Cranberry Juice</span></span></div>
+      <div class="menu-list-row"><span class="name">Nervous Breakdown<span class="translation">Vodka, Chambord, Cranberry Juice</span></span></div>
+      <div class="menu-list-row"><span class="name">Banana Madness<span class="translation">Banana Rum, OJ &amp; Cranberry Juice</span></span></div>
+      <div class="menu-list-row"><span class="name">Cape Codder<span class="translation">Vodka &amp; Orange Juice</span></span></div>
+      <div class="menu-list-row"><span class="name">Blue Hawaiian<span class="translation">Rum, Blue Curaçao &amp; Pineapple Juice</span></span></div>
+      <div class="menu-list-row"><span class="name">Between the Sheets<span class="translation">Brandy, Rum, Triple Sec, Lemon Mix</span></span></div>
+      <div class="menu-list-row"><span class="name">Tootsie Roll<span class="translation">Orange Juice, Kahlua</span></span></div>
+      <div class="menu-list-row"><span class="name">White Russian<span class="translation">Vodka, Kahlua, Splash of Milk</span></span></div>
+      <div class="menu-list-row"><span class="name">Sex on the Beach<span class="translation">Peach Schnapps, Vodka, OJ &amp; Cranberry Juice</span></span></div>
+      <div class="menu-list-row"><span class="name">Long Island Iced Tea<span class="translation">Tequila, Rum, Triple Sec, Gin, Vodka, Lemon Mix, Splash of Cola</span></span><span class="price">$18.00</span></div>
+    </div>
+
+    <h4 class="menu-subheading">On the Rocks / Straight Up <span class="flat-price">$12</span></h4>
+    <div class="menu-list">
+      <div class="menu-list-row"><span class="name">Kamikaze<span class="translation">Vodka, Triple Sec, Rose's Lime Juice</span></span></div>
+      <div class="menu-list-row"><span class="name">Chocolate Covered Cherry<span class="translation">Chambord, Baileys</span></span></div>
+      <div class="menu-list-row"><span class="name">Butterball<span class="translation">Baileys, Butterscotch Schnapps, Goldschläger</span></span></div>
+      <div class="menu-list-row"><span class="name">Carrot Cake<span class="translation">Baileys, Butterscotch Schnapps, Goldschläger</span></span></div>
+      <div class="menu-list-row"><span class="name">B-52<span class="translation">Kahlua, Baileys, Grand Marnier</span></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="newsletter">
+  <h3>Join the Club &amp; Get Updates on Special Events</h3>
+  <form class="newsletter-form">
+    <input type="email" placeholder="Enter your email address" required>
+    <button type="submit" class="btn btn-gold">Subscribe Now</button>
+  </form>
+  <p class="newsletter-msg"></p>
+</section>
+
+<footer id="contact">
+  <div class="container footer-grid">
+    <div class="footer">
+      <div class="footer-logo">
+        <svg width="30" height="30" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M32 58V30" stroke="#d9a441" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M32 34c0-10-8-14-16-13 2 9 8 13 16 13z" fill="#d9a441"/>
+          <path d="M32 30c0-11 9-15 18-14-2 10-9 14-18 14z" fill="#d9a441"/>
+          <path d="M32 26c-4-9 1-16 8-19-1 9-3 15-8 19z" fill="#d9a441"/>
+          <path d="M32 27c4-8 0-16-7-19 0 9 2 15 7 19z" fill="#d9a441"/>
+          <path d="M18 58c1-6 6-9 14-9s13 3 14 9" stroke="#d9a441" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">
+          <span class="top">PRETO'S ISLAND</span><br>
+          <span class="sub">CUISINE &amp; BAR</span>
+        </span>
+      </div>
+      <p class="tag">A celebration of American, Cape Verdean &amp; West Indian cuisine in the heart of Brockton.</p>
+      <div class="socials">
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg>
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 3.3.15 4.8 1.7 4.95 4.95.06 1.3.07 1.6.07 4.8 0 3.2 0 3.6-.07 4.9-.15 3.2-1.7 4.8-4.95 4.95-1.3.06-1.6.07-4.9.07-3.2 0-3.6 0-4.9-.07-3.3-.15-4.8-1.7-4.95-4.95C2.07 15.6 2.07 15.2 2.07 12s0-3.6.07-4.9C2.3 3.9 3.8 2.35 7.1 2.2 8.4 2.13 8.8 2.2 12 2.2zm0 1.8c-3.14 0-3.5 0-4.75.07-2.4.1-3.5 1.24-3.6 3.6C3.6 8.5 3.6 8.86 3.6 12s0 3.5.07 4.75c.1 2.36 1.2 3.5 3.6 3.6 1.24.06 1.6.07 4.73.07 3.14 0 3.5 0 4.75-.07 2.4-.1 3.5-1.24 3.6-3.6.06-1.24.07-1.6.07-4.75s0-3.5-.07-4.75c-.1-2.36-1.21-3.5-3.6-3.6C15.5 4 15.14 4 12 4zm0 3.4a4.6 4.6 0 1 1 0 9.2 4.6 4.6 0 0 1 0-9.2zm0 1.8a2.8 2.8 0 1 0 0 5.6 2.8 2.8 0 0 0 0-5.6zm4.8-2a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"/></svg>
+        </a>
+        <a href="https://yelp.com" target="_blank" rel="noopener" aria-label="Yelp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M11.1 2.1c-.5-.2-1 .1-1.2.6L7.6 9.3c-.2.6.2 1.2.8 1.3l5.5 1.1c.6.1 1.1-.4 1-1l-.3-6.6c0-.5-.4-.9-.9-1L11.1 2.1zM7.2 12.1l-4.8 2.7c-.5.3-.6 1-.2 1.4l3.7 4c.4.4 1 .3 1.3-.1l3-4.4c.3-.5 0-1.2-.6-1.4l-2.4-2.2zm3.1 3.3l-1.1 5.7c-.1.6.4 1.1 1 .9l5-1.6c.5-.2.7-.8.4-1.3l-3.2-4.2c-.3-.4-1-.4-1.3.1zm4.2-2.6l4.6 2c.5.2 1.1-.1 1.1-.7l.3-4.7c0-.6-.5-1-1.1-.8l-4.9 1.6c-.5.2-.6.9-.2 1.3zm-.4-3l3.6-4.1c.4-.4.3-1.1-.2-1.4l-4.5-2.2c-.5-.3-1.1.1-1.1.7l.4 5.5c0 .6.7 1 1.2.7z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <h4>QUICK LINKS</h4>
+      <ul class="links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="news.html" class="nav-link">News</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="menu.html" class="nav-link">Menu</a></li>
+        <li><a href="gallery.html" class="nav-link">Photos</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="hours">
+      <h4>HOURS</h4>
+      <p><strong>Sunday - Tuesday</strong>11:00am - 1:00am</p>
+      <p><strong>Wednesday</strong>Closed</p>
+      <p><strong>Thursday - Saturday</strong>11:00am - 2:00am</p>
+    </div>
+
+    <div>
+      <h4>CONTACT US</h4>
+      <div class="contact-item">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <a href="https://maps.google.com/?q=250+Main+St+Brockton+MA+02302" target="_blank" rel="noopener">250 Main St, Brockton, MA 02302</a>
+      </div>
+      <div class="contact-item">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.9 2z"/></svg>
+        <a href="tel:+15084376900">508-437-6900</a>
+      </div>
+      <div class="contact-item">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" opacity="0"/><path d="M3 6l9 7 9-7M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg>
+        <a href="mailto:info@pretosisland.com">info@pretosisland.com</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <span>© 2026 by Preto's Island Restaurant.</span>
+    <span>Proudly created by DrewBreezy Media</span>
+  </div>
+</footer>
+
+<div id="reserve-modal">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <h3>Reserve a Table</h3>
+    <p>250 Main St, Brockton, MA · (508) 437-6900</p>
+    <form id="reserveForm">
+      <input type="text" placeholder="Full name" required>
+      <input type="tel" placeholder="Phone number" required>
+      <input type="date" required>
+      <select required>
+        <option value="" disabled selected>Party size</option>
+        <option>1</option><option>2</option><option>3</option><option>4</option>
+        <option>5</option><option>6+</option>
+      </select>
+      <button type="submit" class="btn btn-gold">Request Reservation</button>
+    </form>
+  </div>
+</div>
+
+<script src="assets/main.js"></script>
+
+</body>
+</html>

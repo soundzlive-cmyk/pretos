@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | Preto's Island</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div class="nav-overlay" id="navOverlay"></div>
+
+<header id="siteHeader">
+  <div class="container header-inner">
+    <a href="index.html" class="logo" aria-label="Preto's Island home">
+      <svg width="34" height="34" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M32 58V30" stroke="#d9a441" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M32 34c0-10-8-14-16-13 2 9 8 13 16 13z" fill="#d9a441"/>
+        <path d="M32 30c0-11 9-15 18-14-2 10-9 14-18 14z" fill="#d9a441"/>
+        <path d="M32 26c-4-9 1-16 8-19-1 9-3 15-8 19z" fill="#d9a441"/>
+        <path d="M32 27c4-8 0-16-7-19 0 9 2 15 7 19z" fill="#d9a441"/>
+        <path d="M18 58c1-6 6-9 14-9s13 3 14 9" stroke="#d9a441" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <span class="logo-text">
+        <span class="top">PRETO'S ISLAND</span><br>
+        <span class="sub">CUISINE &amp; BAR</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="news.html" class="nav-link">News</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="menu.html" class="nav-link">Menu</a>
+      <a href="gallery.html" class="nav-link active">Photos</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#reserve" class="btn btn-gold" id="reserveBtnHeader">Reserve a Table</a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero video">
+  <video class="page-hero-video" autoplay muted loop playsinline poster="assets/gallery-toast-poster.jpg">
+    <source src="assets/gallery-toast.mp4" type="video/mp4">
+  </video>
+  <div class="page-hero-content">
+    <h1>Gallery</h1>
+    <div class="divider"></div>
+  </div>
+</section>
+
+<section class="menu-intro">
+  <div class="container">
+    <div class="menu-filters">
+      <button class="filter-pill active" data-filter="all">All</button>
+      <button class="filter-pill" data-filter="food">Food</button>
+      <button class="filter-pill" data-filter="drinks">Drinks</button>
+      <button class="filter-pill" data-filter="people">People</button>
+      <button class="filter-pill" data-filter="events">Events</button>
+      <button class="filter-pill" data-filter="atmosphere">Atmosphere</button>
+    </div>
+  </div>
+</section>
+
+<section class="photo-grid-section">
+  <div class="container">
+    <div class="gallery-grid">
+      <a href="#" class="filterable" data-category="food"><img src="assets/live-food-1.jpg" alt="Octopus stew with clams"></a>
+      <a href="#" class="filterable" data-category="events"><img src="assets/live-events-1.jpg" alt="Live music performance"></a>
+      <a href="#" class="filterable" data-category="drinks"><img src="assets/live-drinks-1.jpg" alt="Bar bottle display"></a>
+      <a href="#" class="filterable" data-category="people"><img src="assets/live-people-1.jpg" alt="Guests dining in the dining room"></a>
+
+      <a href="#" class="filterable" data-category="drinks"><img src="assets/live-drinks-2.jpg" alt="Cocktails served on a tray"></a>
+      <a href="#" class="filterable" data-category="people"><img src="assets/live-people-2.jpg" alt="Guests enjoying a margarita"></a>
+      <a href="#" class="filterable" data-category="drinks"><img src="assets/live-drinks-3.jpg" alt="Margarita with lime garnish"></a>
+      <a href="#" class="filterable" data-category="food"><img src="assets/live-food-2.jpg" alt="Cod fish fritters"></a>
+
+      <a href="#" class="filterable" data-category="events"><img src="assets/live-events-2.jpg" alt="Reserved table set for a wine event"></a>
+      <a href="#" class="filterable" data-category="drinks"><img src="assets/live-drinks-4.jpg" alt="Cocktail at the bar"></a>
+      <a href="#" class="filterable" data-category="food"><img src="assets/live-food-3.jpg" alt="Whole grilled red snapper"></a>
+      <a href="#" class="filterable" data-category="atmosphere"><img src="assets/live-atmosphere-1.jpg" alt="Cultural artwork on the dining room wall"></a>
+
+      <a href="#" class="filterable" data-category="people"><img src="assets/live-people-3.jpg" alt="Guests posing together at the bar"></a>
+      <a href="#" class="filterable" data-category="events"><img src="assets/live-events-3.jpg" alt="Bartender presenting a round of shots"></a>
+      <a href="#" class="filterable" data-category="people"><img src="assets/live-people-4.jpg" alt="Large group gathered for a dinner celebration"></a>
+    </div>
+  </div>
+</section>
+
+<section class="newsletter">
+  <h3>Join the Club &amp; Get Updates on Special Events</h3>
+  <form class="newsletter-form">
+    <input type="email" placeholder="Enter your email address" required>
+    <button type="submit" class="btn btn-gold">Subscribe Now</button>
+  </form>
+  <p class="newsletter-msg"></p>
+</section>
+
+<footer id="contact">
+  <div class="container footer-grid">
+    <div class="footer">
+      <div class="footer-logo">
+        <svg width="30" height="30" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M32 58V30" stroke="#d9a441" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M32 34c0-10-8-14-16-13 2 9 8 13 16 13z" fill="#d9a441"/>
+          <path d="M32 30c0-11 9-15 18-14-2 10-9 14-18 14z" fill="#d9a441"/>
+          <path d="M32 26c-4-9 1-16 8-19-1 9-3 15-8 19z" fill="#d9a441"/>
+          <path d="M32 27c4-8 0-16-7-19 0 9 2 15 7 19z" fill="#d9a441"/>
+          <path d="M18 58c1-6 6-9 14-9s13 3 14 9" stroke="#d9a441" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">
+          <span class="top">PRETO'S ISLAND</span><br>
+          <span class="sub">CUISINE &amp; BAR</span>
+        </span>
+      </div>
+      <p class="tag">A celebration of American, Cape Verdean &amp; West Indian cuisine in the heart of Brockton.</p>
+      <div class="socials">
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg>
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 3.3.15 4.8 1.7 4.95 4.95.06 1.3.07 1.6.07 4.8 0 3.2 0 3.6-.07 4.9-.15 3.2-1.7 4.8-4.95 4.95-1.3.06-1.6.07-4.9.07-3.2 0-3.6 0-4.9-.07-3.3-.15-4.8-1.7-4.95-4.95C2.07 15.6 2.07 15.2 2.07 12s0-3.6.07-4.9C2.3 3.9 3.8 2.35 7.1 2.2 8.4 2.13 8.8 2.2 12 2.2zm0 1.8c-3.14 0-3.5 0-4.75.07-2.4.1-3.5 1.24-3.6 3.6C3.6 8.5 3.6 8.86 3.6 12s0 3.5.07 4.75c.1 2.36 1.2 3.5 3.6 3.6 1.24.06 1.6.07 4.73.07 3.14 0 3.5 0 4.75-.07 2.4-.1 3.5-1.24 3.6-3.6.06-1.24.07-1.6.07-4.75s0-3.5-.07-4.75c-.1-2.36-1.21-3.5-3.6-3.6C15.5 4 15.14 4 12 4zm0 3.4a4.6 4.6 0 1 1 0 9.2 4.6 4.6 0 0 1 0-9.2zm0 1.8a2.8 2.8 0 1 0 0 5.6 2.8 2.8 0 0 0 0-5.6zm4.8-2a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"/></svg>
+        </a>
+        <a href="https://yelp.com" target="_blank" rel="noopener" aria-label="Yelp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M11.1 2.1c-.5-.2-1 .1-1.2.6L7.6 9.3c-.2.6.2 1.2.8 1.3l5.5 1.1c.6.1 1.1-.4 1-1l-.3-6.6c0-.5-.4-.9-.9-1L11.1 2.1zM7.2 12.1l-4.8 2.7c-.5.3-.6 1-.2 1.4l3.7 4c.4.4 1 .3 1.3-.1l3-4.4c.3-.5 0-1.2-.6-1.4l-2.4-2.2zm3.1 3.3l-1.1 5.7c-.1.6.4 1.1 1 .9l5-1.6c.5-.2.7-.8.4-1.3l-3.2-4.2c-.3-.4-1-.4-1.3.1zm4.2-2.6l4.6 2c.5.2 1.1-.1 1.1-.7l.3-4.7c0-.6-.5-1-1.1-.8l-4.9 1.6c-.5.2-.6.9-.2 1.3zm-.4-3l3.6-4.1c.4-.4.3-1.1-.2-1.4l-4.5-2.2c-.5-.3-1.1.1-1.1.7l.4 5.5c0 .6.7 1 1.2.7z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <h4>QUICK LINKS</h4>
+      <ul class="links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="news.html" class="nav-link">News</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="menu.html" class="nav-link">Menu</a></li>
+        <li><a href="gallery.html" class="nav-link">Photos</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="hours">
+      <h4>HOURS</h4>
+      <p><strong>Sunday - Tuesday</strong>11:00am - 1:00am</p>
+      <p><strong>Wednesday</strong>Closed</p>
+      <p><strong>Thursday - Saturday</strong>11:00am - 2:00am</p>
+    </div>
+
+    <div>
+      <h4>CONTACT US</h4>
+      <div class="contact-item">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <a href="https://maps.google.com/?q=250+Main+St+Brockton+MA+02302" target="_blank" rel="noopener">250 Main St, Brockton, MA 02302</a>
+      </div>
+      <div class="contact-item">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.9 2z"/></svg>
+        <a href="tel:+15084376900">508-437-6900</a>
+      </div>
+      <div class="contact-item">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" opacity="0"/><path d="M3 6l9 7 9-7M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg>
+        <a href="mailto:info@pretosisland.com">info@pretosisland.com</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <span>© 2026 by Preto's Island Restaurant.</span>
+    <span>Proudly created by DrewBreezy Media</span>
+  </div>
+</footer>
+
+<div id="lightbox">
+  <button class="modal-close" aria-label="Close">&times;</button>
+  <img src="" alt="">
+</div>
+
+<div id="reserve-modal">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <h3>Reserve a Table</h3>
+    <p>250 Main St, Brockton, MA · (508) 437-6900</p>
+    <form id="reserveForm">
+      <input type="text" placeholder="Full name" required>
+      <input type="tel" placeholder="Phone number" required>
+      <input type="date" required>
+      <select required>
+        <option value="" disabled selected>Party size</option>
+        <option>1</option><option>2</option><option>3</option><option>4</option>
+        <option>5</option><option>6+</option>
+      </select>
+      <button type="submit" class="btn btn-gold">Request Reservation</button>
+    </form>
+  </div>
+</div>
+
+<script src="assets/main.js"></script>
+
+</body>
+</html>

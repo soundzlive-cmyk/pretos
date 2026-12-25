@@ -1,0 +1,166 @@
+// Sticky header shrink
+const header = document.getElementById('siteHeader');
+if (header) {
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+}
+
+// Mobile menu toggle
+const hamburger = document.getElementById('hamburgerBtn');
+const mainNav = document.getElementById('mainNav');
+const navOverlay = document.getElementById('navOverlay');
+function closeMenu(){
+  if (!mainNav) return;
+  mainNav.classList.remove('open');
+  navOverlay.classList.remove('open');
+  hamburger.setAttribute('aria-expanded','false');
+}
+if (hamburger && mainNav && navOverlay) {
+  hamburger.addEventListener('click', () => {
+    const isOpen = mainNav.classList.toggle('open');
+    navOverlay.classList.toggle('open', isOpen);
+    hamburger.setAttribute('aria-expanded', String(isOpen));
+  });
+  navOverlay.addEventListener('click', closeMenu);
+}
+
+const navLinks = document.querySelectorAll('.nav-link');
+navLinks.forEach(link => {
+  link.addEventListener('click', () => closeMenu());
+});
+
+// Active nav link on scroll (IntersectionObserver) — only meaningful on pages
+// that contain these in-page anchor sections (currently the homepage).
+const sections = ['top']
+  .map(id => document.getElementById(id))
+  .filter(Boolean);
+
+if (sections.length) {
+  const setActive = (id) => {
+    navLinks.forEach(l => l.classList.toggle('active', l.dataset.target === id));
+  };
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) setActive(entry.target.id);
+    });
+  }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+  sections.forEach(sec => observer.observe(sec));
+}
+
+// Reserve modal
+const modal = document.getElementById('reserve-modal');
+if (modal) {
+  const openModal = (e) => { e.preventDefault(); modal.classList.add('open'); };
+  const reserveBtnHeader = document.getElementById('reserveBtnHeader');
+  const reserveBtnHero = document.getElementById('reserveBtnHero');
+  if (reserveBtnHeader) reserveBtnHeader.addEventListener('click', openModal);
+  if (reserveBtnHero) reserveBtnHero.addEventListener('click', openModal);
+
+  const modalClose = document.getElementById('modalClose');
+  if (modalClose) modalClose.addEventListener('click', () => modal.classList.remove('open'));
+  modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('open'); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') modal.classList.remove('open'); });
+
+  const reserveForm = document.getElementById('reserveForm');
+  if (reserveForm) {
+    reserveForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      modal.querySelector('.modal-card').innerHTML =
+        '<h3>Request Sent!</h3><p>Thank you — we\'ll confirm your reservation shortly by phone.</p>';
+      setTimeout(() => modal.classList.remove('open'), 1800);
+    });
+  }
+}
+
+// Menu page: category filter pills
+const filterPills = document.querySelectorAll('.filter-pill');
+if (filterPills.length) {
+  const sectionHeads = document.querySelectorAll('[data-section-category]');
+  const items = document.querySelectorAll('.filterable[data-category]');
+  filterPills.forEach(pill => {
+    pill.addEventListener('click', () => {
+      filterPills.forEach(p => p.classList.remove('active'));
+      pill.classList.add('active');
+      const cat = pill.dataset.filter;
+
+      // Section-based filtering (e.g. Menu page's category blocks)
+      sectionHeads.forEach(section => {
+        const sectionCat = section.dataset.sectionCategory;
+        const show = cat === 'all' || cat === sectionCat;
+        section.style.display = show ? '' : 'none';
+      });
+
+      // Item-based filtering (e.g. Photos page's flat grid)
+      items.forEach(item => {
+        const show = cat === 'all' || cat === item.dataset.category;
+        item.style.display = show ? '' : 'none';
+      });
+    });
+  });
+}
+
+// Menu page: "View All" links jump to & activate the matching filter pill
+document.querySelectorAll('[data-view-all]').forEach(link => {
+  link.addEventListener('click', (e) => {
+    e.preventDefault();
+    const cat = link.dataset.viewAll;
+    const pill = document.querySelector(`.filter-pill[data-filter="${cat}"]`);
+    if (pill) pill.click();
+    document.getElementById('menu-top')?.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+// Photos page: lightbox
+const lightbox = document.getElementById('lightbox');
+if (lightbox) {
+  const lightboxImg = lightbox.querySelector('img');
+  document.querySelectorAll('.gallery-grid a').forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      lightboxImg.src = link.querySelector('img').src;
+      lightboxImg.alt = link.querySelector('img').alt;
+      lightbox.classList.add('open');
+    });
+  });
+  lightbox.querySelector('.modal-close').addEventListener('click', () => lightbox.classList.remove('open'));
+  lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.classList.remove('open'); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') lightbox.classList.remove('open'); });
+}
+
+// Contact page: message form
+const contactForm = document.getElementById('contactForm');
+if (contactForm) {
+  contactForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const msg = document.getElementById('contactFormMsg');
+    contactForm.reset();
+    if (msg) {
+      msg.textContent = "Message sent! We'll get back to you shortly.";
+      msg.classList.add('show');
+    }
+  });
+}
+
+// News page: inline "read more" expand
+document.querySelectorAll('.read-more').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const card = btn.closest('.news-card');
+    const more = card.querySelector('.more-text');
+    const isOpen = more.classList.toggle('open');
+    btn.textContent = isOpen ? 'Read Less' : 'Read More';
+  });
+});
+
+// Newsletter subscribe forms
+document.querySelectorAll('.newsletter-form').forEach(form => {
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const msg = form.parentElement.querySelector('.newsletter-msg');
+    form.reset();
+    if (msg) {
+      msg.textContent = "You're subscribed! Watch your inbox for updates.";
+      msg.classList.add('show');
+    }
+  });
+});
