@@ -29,7 +29,7 @@ async function sendToPretos(form, type) {
 // Say "sent" only once the request has gone out. If it fails, keep what was typed.
 function connectForm(form, msg, { type, off, sent }) {
   const button = form.querySelector('[type="submit"]');
-  const say = (text) => { msg.textContent = text; msg.classList.add('show'); };
+  const say = (text) => { msg.textContent = text; msg.classList.add('show'); msg.scrollIntoView({ block: 'nearest' }); };
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (!PRETOS_FORM_URL) { say(`${off} ${CALL_US}`); return; }
