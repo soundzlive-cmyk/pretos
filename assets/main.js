@@ -265,7 +265,7 @@ if (insideSlides) {
   setPlaying(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
 }
 
-// Home page storefront: afternoon, then night with the lights and TVs on for a minute, then back.
+// Home page storefront: afternoon, then night with the lights and TVs on under the sign for 30 seconds, then back.
 const heroPhoto = document.getElementById('heroPhoto');
 if (heroPhoto) {
   const heroPause = heroPhoto.querySelector('.hero-pause');
@@ -273,7 +273,7 @@ if (heroPhoto) {
   const steps = [
     ['', 6000 + 20000],
     ['night', 6000],
-    ['night lit', 2000 + 60000],
+    ['night lit', 2000 + 30000],
     ['night', 2000]
   ];
   let step = 0;
@@ -296,7 +296,7 @@ if (heroPhoto) {
   // The night photos load after the page, so they never slow down the first view.
   const addScene = (name) => {
     const img = new Image();
-    img.src = `assets/home-storefront-${name}.webp`;
+    img.src = `assets/home-storefront-${name}.webp?v=6`;
     img.alt = '';
     img.className = `hero-scene hero-${name}`;
     return img.decode().then(() => img);
