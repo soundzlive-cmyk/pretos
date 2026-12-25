@@ -14,7 +14,7 @@ const PRETOS_QUESTIONS = {
   message: 'entry.1351711712',
 };
 
-const CALL_US = 'Please call us at (508) 437-6900.';
+const CALL_US = 'Please call us at (508) 427-6900.';
 
 // Google does not let other sites read its answer, so this only fails when the
 // request could not be sent at all.
