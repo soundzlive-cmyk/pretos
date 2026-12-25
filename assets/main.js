@@ -1,19 +1,32 @@
-// Every form on the site goes to one form, called "pretos". Paste its address
-// between the quotes to switch sending on. While it is empty, visitors are asked to call.
+// Every form on the site goes to one Google Form, called "pretos".
+// PRETOS_FORM_URL is that form's address ending in /formResponse. While it is
+// empty, visitors are asked to call. PRETOS_QUESTIONS gives the id of each
+// Google Form question; if a question is deleted and re-added, its id changes.
 const PRETOS_FORM_URL = '';
+const PRETOS_QUESTIONS = {
+  type: '',
+  name: '',
+  phone: '',
+  email: '',
+  date: '',
+  time: '',
+  party_size: '',
+  message: '',
+};
 
 const CALL_US = 'Please call us at (508) 437-6900.';
 
+// Google does not let other sites read its answer, so this only fails when the
+// request could not be sent at all.
 async function sendToPretos(form, type) {
-  const response = await fetch(PRETOS_FORM_URL, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-    body: JSON.stringify({ form: 'pretos', type, ...Object.fromEntries(new FormData(form)) }),
-  });
-  if (!response.ok) throw new Error(`Form service answered ${response.status}`);
+  const body = new URLSearchParams({ [PRETOS_QUESTIONS.type]: type });
+  for (const [field, value] of new FormData(form)) {
+    if (PRETOS_QUESTIONS[field]) body.append(PRETOS_QUESTIONS[field], value);
+  }
+  await fetch(PRETOS_FORM_URL, { method: 'POST', mode: 'no-cors', body });
 }
 
-// Say "sent" only after the form service has accepted it. If it fails, keep what was typed.
+// Say "sent" only once the request has gone out. If it fails, keep what was typed.
 function connectForm(form, msg, { type, off, sent }) {
   const button = form.querySelector('[type="submit"]');
   const say = (text) => { msg.textContent = text; msg.classList.add('show'); };
@@ -115,7 +128,7 @@ if (modal) {
     connectForm(reserveForm, document.getElementById('reserveFormMsg'), {
       type: 'Reservation request',
       off: "Online requests aren't available yet.",
-      sent: "Request received. Your table isn't confirmed until we call you.",
+      sent: "Request sent. Your table isn't confirmed until we call you.",
     });
   }
 }
