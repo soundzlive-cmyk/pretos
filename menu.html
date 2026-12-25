@@ -67,22 +67,21 @@
 
 <section class="menu-favorites">
   <div class="container">
-    <h2>Chef's Favorites</h2>
+    <h2>From Our Kitchen</h2>
     <div class="menu-items">
-      <div class="menu-item">
-        <img src="assets/favorite-platter.webp" alt="Grilled appetizer platter">
-        <h3>Grilled Appetizer Platter</h3>
-      </div>
-      <div class="menu-item">
-        <img src="assets/favorite-shrimp.webp" alt="Island-spiced shrimp dish">
-        <h3>Island-Spiced Shrimp</h3>
-      </div>
-      <div class="menu-item">
-        <img src="assets/favorite-short-rib.webp" alt="Braised short rib entrée">
-        <h3>Braised Short Rib</h3>
-      </div>
+      <figure>
+        <img src="assets/menu-red-snapper.webp" width="720" height="480" alt="Whole red snapper with rice, broccoli and vegetables">
+        <figcaption>Goraz <span class="translation">Red Snapper</span></figcaption>
+      </figure>
+      <figure>
+        <img src="assets/menu-octopus-stew.webp" width="720" height="480" alt="Octopus stew in tomato sauce">
+        <figcaption>Polvo Estufado <span class="translation">Stewed Octopus</span></figcaption>
+      </figure>
+      <figure>
+        <img src="assets/menu-cod-fritters.webp" width="720" height="480" alt="Cod fish fritters with a dipping sauce">
+        <figcaption>Pasteis de Bacalhau <span class="translation">Cod Fish Fritters</span></figcaption>
+      </figure>
     </div>
-    <p class="menu-favorites-note">A preview of guest favorites — see our full menu below.</p>
   </div>
 </section>
 
@@ -101,270 +100,231 @@
   </div>
 </div>
 
-<section class="menu-section" data-section-category="aperitivos">
-  <div class="container">
-    <div class="menu-layout">
-    <div class="menu-section-head"><h2>Aperitivos</h2><p>Appetizers</p></div>
+<section class="menu-sheet" id="menu-food">
+  <div class="container menu-columns">
     <div>
-    <div class="menu-list">
-      <div class="menu-list-row"><span class="name">Manolroca</span><span class="price">$7.00</span></div>
-      <div class="menu-list-row"><span class="name">Picadinho de Carne com Mandioca<span class="translation">Chopped Meat with Yuca</span></span><span class="price">$10.00</span></div>
-      <div class="menu-list-row"><span class="name">Rissóis de Camarão<span class="translation">Shrimp Fritter (6)</span></span><span class="price">$15.00</span></div>
-      <div class="menu-list-row"><span class="name">Asas de Galinha<span class="translation">Fried Chicken Wings (7)</span></span><span class="price">$8.00</span></div>
-      <div class="menu-list-row"><span class="name">Pincho<span class="translation">Shish Kabob (each)</span></span><span class="price">$3.00</span></div>
-      <div class="menu-list-row"><span class="name">Orelha de Porco<span class="translation">Pig Ear</span></span><span class="price">$6.00</span></div>
-      <div class="menu-list-row"><span class="name">Arroz e Batata<span class="translation">Rice &amp; Potato</span></span><span class="price">$11.00</span></div>
-      <div class="menu-list-row"><span class="name">Camarão<span class="translation">Sautéed Shrimp</span></span><span class="price">$14.00</span></div>
-      <div class="menu-list-row"><span class="name">Dosa de Batata e Ovo<span class="translation">Sweet Potato &amp; Eggs</span></span><span class="price">$7.00</span></div>
-      <div class="menu-list-row"><span class="name">Scalope<span class="translation">Scallops</span></span><span class="price">$20.00</span></div>
-      <div class="menu-list-row"><span class="name">Rabo Lagosta<span class="translation">Lobster Tail</span></span><span class="price">Mkt. Price</span></div>
-      <div class="menu-list-row"><span class="name">Polvo Inteiro<span class="translation">Whole Octopus</span></span><span class="price">$24.00</span></div>
-      <div class="menu-list-row"><span class="name">Polvo Grelhado ou Estofado<span class="translation">Grilled &amp; Stewed Octopus</span></span><span class="price">$15.00</span></div>
-      <div class="menu-list-row"><span class="name">Polvo e Batata<span class="translation">Octopus &amp; Potatoes</span></span><span class="price">$20.00</span></div>
-      <div class="menu-list-row"><span class="name">Pasteis de Bacalhau<span class="translation">Cod Fish Fritters (6)</span></span><span class="price">$15.00</span></div>
-      <div class="menu-list-row"><span class="name">Buzio<span class="translation">Conch</span></span><span class="price">$17.00</span></div>
-      <div class="menu-list-row"><span class="name">Isca e Batata<span class="translation">Liver &amp; Potatoes</span></span><span class="price">$13.00</span></div>
-      <div class="menu-list-row"><span class="name">Frango Grelhado<span class="translation">Grilled Chicken</span></span><span class="price">$7.00</span></div>
-      <div class="menu-list-row"><span class="name">Isca e Mandioca<span class="translation">Liver &amp; Yuca</span></span><span class="price">$13.00</span></div>
-      <div class="menu-list-row"><span class="name">Mix Polvo e Camarão<span class="translation">Octopus &amp; Shrimp Mix — 1/2</span></span><span class="price">$16.00</span></div>
-      <div class="menu-list-row"><span class="name">Mix Polvo e Camarão<span class="translation">Octopus &amp; Shrimp Mix — 1/1</span></span><span class="price">$32.00</span></div>
+      <section class="menu-section" data-section-category="aperitivos">
+        <h2 class="menu-title"><span class="script">Aperitivos</span> <span class="menu-title-note">Appetizers</span></h2>
+        <ul class="menu-list">
+          <li class="menu-list-row"><span class="name">Manolroca</span><span class="price">$7.00</span></li>
+          <li class="menu-list-row"><span class="name">Picadinho de Carne com Mandioca <span class="translation">Chopped Meat with Yuca</span></span><span class="price">$10.00</span></li>
+          <li class="menu-list-row"><span class="name">Rissóis de Camarão <span class="translation">Shrimp Fritter (6)</span></span><span class="price">$15.00</span></li>
+          <li class="menu-list-row"><span class="name">Asas de Galinha <span class="translation">Fried Chicken Wings (7)</span></span><span class="price">$8.00</span></li>
+          <li class="menu-list-row"><span class="name">Pincho <span class="translation">Shish Kabob (each)</span></span><span class="price">$3.00</span></li>
+          <li class="menu-list-row"><span class="name">Oredja Porco <span class="translation">Pig Ear</span></span><span class="price">$6.00</span></li>
+          <li class="menu-list-row"><span class="name">Arroz e Batata <span class="translation">Rice &amp; Potato</span></span><span class="price">$11.00</span></li>
+          <li class="menu-list-row"><span class="name">Camarão <span class="translation">Sautéed Shrimp</span></span><span class="price">$14.00</span></li>
+          <li class="menu-list-row"><span class="name">Dosa de Batata e Ovo <span class="translation">Sweet Potato &amp; Eggs</span></span><span class="price">$7.00</span></li>
+          <li class="menu-list-row"><span class="name">Scalope <span class="translation">Scallops</span></span><span class="price">$20.00</span></li>
+          <li class="menu-list-row"><span class="name">Rabo Lagosta <span class="translation">Lobster Tail</span></span><span class="price">Mkt. Price</span></li>
+          <li class="menu-list-row"><span class="name">Polvo Inteiro <span class="translation">Whole Octopus</span></span><span class="price">$24.00</span></li>
+          <li class="menu-list-row"><span class="name">Polvo Grelhado ou Estofado <span class="translation">Grilled &amp; Stewed Octopus</span></span><span class="price">$15.00</span></li>
+          <li class="menu-list-row"><span class="name">Polvo e Batata <span class="translation">Octopus &amp; Potatoes</span></span><span class="price">$20.00</span></li>
+          <li class="menu-list-row"><span class="name">Pasteis de Bacalhau <span class="translation">Cod Fish Fritters (6)</span></span><span class="price">$15.00</span></li>
+          <li class="menu-list-row"><span class="name">Buzio <span class="translation">Conch</span></span><span class="price">$17.00</span></li>
+          <li class="menu-list-row"><span class="name">Isca e Batata <span class="translation">Liver &amp; Potatoes</span></span><span class="price">$13.00</span></li>
+          <li class="menu-list-row"><span class="name">Frango Grelhado <span class="translation">Grilled Chicken</span></span><span class="price">$7.00</span></li>
+          <li class="menu-list-row"><span class="name">Isca e Mandioca <span class="translation">Liver &amp; Yuca</span></span><span class="price">$13.00</span></li>
+          <li class="menu-list-row"><span class="name">Mix Polvo e Camarão, 1/2 <span class="translation">Octopus &amp; Shrimp Mix</span></span><span class="price">$16.00</span></li>
+          <li class="menu-list-row"><span class="name">Mix Polvo e Camarão, 1/1 <span class="translation">Octopus &amp; Shrimp Mix</span></span><span class="price">$32.00</span></li>
+        </ul>
+      </section>
+      <section class="menu-section" data-section-category="sopa">
+        <h2 class="menu-title"><span class="script">Sopa</span> <span class="menu-title-note">Soup</span></h2>
+        <ul class="menu-list">
+          <li class="menu-list-row"><span class="name">Vegetable Soup</span><span class="price">$8.00</span></li>
+          <li class="menu-list-row"><span class="name">Canja <span class="translation">Chicken Soup</span></span><span class="price">$6.00</span></li>
+          <li class="menu-list-row"><span class="name">Sopa de Mariscos <span class="translation">Seafood Soup</span></span><span class="price">$14.50</span></li>
+        </ul>
+      </section>
+      <section class="menu-section" data-section-category="de-terra">
+        <h2 class="menu-title"><span class="script">De Terra</span> <span class="menu-title-note">From the Land</span></h2>
+        <ul class="menu-list">
+          <li class="menu-list-row"><span class="name">Bife com Nata e Cogumelos <span class="translation">Steak in Mushroom Cream Sauce</span></span><span class="price">$18.00</span></li>
+          <li class="menu-list-row"><span class="name">Bife com Pimentos e Cebolada <span class="translation">Steak with Peppers &amp; Onions</span></span><span class="price">$16.00</span></li>
+          <li class="menu-list-row"><span class="name">Costuleta de Porco <span class="translation">Pork Chops</span></span><span class="price">$15.00</span></li>
+          <li class="menu-list-row"><span class="name">Bitoque <span class="translation">Steak &amp; Fried Egg</span></span><span class="price">$15.00</span></li>
+          <li class="menu-list-row"><span class="name">Bitoque Mozambique <span class="translation">Steak Served in Mozambique Sauce with a Fried Egg</span></span><span class="price">$21.00 / $30.00</span></li>
+          <li class="menu-list-row"><span class="name">Frango Grelhado <span class="translation">Grilled Chicken</span></span><span class="price">$17.00</span></li>
+          <li class="menu-list-row"><span class="name">Peito Galinha Grelhado <span class="translation">Grilled Chicken Breast</span></span><span class="price">$15.00</span></li>
+          <li class="menu-list-row"><span class="name">Peito de Galinha com Nata <span class="translation">Chicken Breast with Heavy Cream (+ Shrimp $4.00)</span></span><span class="price">$16.50</span></li>
+          <li class="menu-list-row"><span class="name">Asa de Galinha <span class="translation">Chicken Wing Entrée</span></span><span class="price">$10.00</span></li>
+        </ul>
+        <p class="menu-note">All entrées come with rice, and your choice of salad or French fries. Substitutions can be made.</p>
+      </section>
     </div>
-    </div>
+    <div>
+      <section class="menu-section" data-section-category="de-mar">
+        <h2 class="menu-title"><span class="script">De Mar</span> <span class="menu-title-note">From the Sea</span></h2>
+        <ul class="menu-list">
+          <li class="menu-list-row"><span class="name">Atum Grelhado <span class="translation">Grilled Tuna</span></span><span class="price">$16.00</span></li>
+          <li class="menu-list-row"><span class="name">Arroz de Mariscos <span class="translation">Seafood Rice</span></span><span class="price">$21.00 / $35.00</span></li>
+          <li class="menu-list-row"><span class="name">Atum Estufado <span class="translation">Stewed Tuna</span></span><span class="price">$15.00</span></li>
+          <li class="menu-list-row"><span class="name">Barriga de Atum <span class="translation">Tuna Belly</span></span><span class="price">$14.00</span></li>
+          <li class="menu-list-row"><span class="name">Bife de Atum com Camarão <span class="translation">Tuna Steak &amp; Shrimp</span></span><span class="price">$23.00</span></li>
+          <li class="menu-list-row"><span class="name">Camarão Grelhado <span class="translation">Grilled Shrimp</span></span><span class="price">$17.50</span></li>
+          <li class="menu-list-row"><span class="name">Camarão Frito com Coco <span class="translation">Coconut Shrimp</span></span><span class="price">$16.00</span></li>
+          <li class="menu-list-row"><span class="name">Camarão à Mozambique <span class="translation">Shrimp in Mozambique Sauce</span></span><span class="price">$18.00</span></li>
+          <li class="menu-list-row"><span class="name">Camarão e Polvo <span class="translation">Shrimp &amp; Octopus</span></span><span class="price">$33.00</span></li>
+          <li class="menu-list-row"><span class="name">Bife com Camarão e Rabo Lagosta <span class="translation">Steak, Shrimp &amp; Lobster Tail</span></span><span class="price">$40.00</span></li>
+          <li class="menu-list-row"><span class="name">Lagosta <span class="translation">Lobster</span></span><span class="price">Mkt. Price</span></li>
+          <li class="menu-list-row"><span class="name">Lagosta e Polvo <span class="translation">Lobster &amp; Octopus</span></span><span class="price">$33.00</span></li>
+          <li class="menu-list-row"><span class="name">Polvo Inteiro <span class="translation">Whole Octopus</span></span><span class="price">$30.00</span></li>
+          <li class="menu-list-row"><span class="name">Polvo Estufado <span class="translation">Stewed Octopus</span></span><span class="price">$19.00</span></li>
+          <li class="menu-list-row"><span class="name">Polvo Grelhado <span class="translation">Grilled Octopus</span></span><span class="price">$19.00</span></li>
+          <li class="menu-list-row"><span class="name">Garoupa <span class="translation">Grouper</span></span><span class="price">$20.00</span></li>
+          <li class="menu-list-row"><span class="name">Sargo <span class="translation">Bream</span></span><span class="price">$15.00</span></li>
+          <li class="menu-list-row"><span class="name">Talapia</span><span class="price">$14.00</span></li>
+          <li class="menu-list-row"><span class="name">Salmão Grelhado <span class="translation">Grilled Salmon</span></span><span class="price">$16.50</span></li>
+          <li class="menu-list-row"><span class="name">Salmão Mozambique <span class="translation">Salmon in Mozambique Sauce, Shrimp (1/2 | 1/1)</span></span><span class="price">$21.00 / $27.00</span></li>
+          <li class="menu-list-row"><span class="name">Goraz <span class="translation">Red Snapper</span></span><span class="price">$16.00</span></li>
+          <li class="menu-list-row"><span class="name">Goraz com Camarão <span class="translation">Red Snapper with Shrimp</span></span><span class="price">$20.00</span></li>
+          <li class="menu-list-row"><span class="name">Buzio Estufado <span class="translation">Stewed Conch</span></span><span class="price">$18.00</span></li>
+          <li class="menu-list-row"><span class="name">Bacalhau Grelhado <span class="translation">Grilled Cod Fish</span></span><span class="price">$20.00</span></li>
+          <li class="menu-list-row"><span class="name">Bacalhau Gomes Sá <span class="translation">Cod Fish in Gomes Sá Sauce</span></span><span class="price">$19.00</span></li>
+          <li class="menu-list-row"><span class="name">Bacalhau à Bras <span class="translation">Shredded Cod, Thinly Fried Potatoes Scrambled with Eggs</span></span><span class="price">$22.00</span></li>
+          <li class="menu-list-row"><span class="name">Bacalhau com Todos <span class="translation">Cod Fish &amp; Vegetables</span></span><span class="price">$19.00</span></li>
+          <li class="menu-list-row"><span class="name">Bacalhau com Natas <span class="translation">Cod Fish in Cream Sauce</span></span><span class="price">$20.00</span></li>
+          <li class="menu-list-row"><span class="name">Bacalhau Sem Espinha <span class="translation">Boneless Cod Fish</span></span><span class="price">$22.00</span></li>
+          <li class="menu-list-row"><span class="name">Bacalhau Grande</span><span class="price">$40.00</span></li>
+        </ul>
+      </section>
+      <section class="menu-section" data-section-category="brunch">
+        <h2 class="menu-title"><span class="script">Brunch</span></h2>
+        <ul class="menu-list">
+          <li class="menu-list-row"><span class="name">Mimosa</span><span class="price">$22.00</span></li>
+          <li class="menu-list-row"><span class="name">Buffet</span><span class="price">$22.00</span></li>
+          <li class="menu-list-row"><span class="name">Kid’s Buffet</span><span class="price">$22.00</span></li>
+        </ul>
+      </section>
+      <section class="menu-section" data-section-category="desserts">
+        <h2 class="menu-title"><span class="script">Sobremesa</span> <span class="menu-title-note">Desserts</span> <span class="flat-price">$5</span></h2>
+        <ul class="menu-inline">
+          <li>Doce Papaya <span class="translation">Sweet Papaya</span></li>
+          <li>Doce Leite <span class="translation">Sweet Milk</span></li>
+          <li>Queijadinhas</li>
+          <li>Pudim de Queijo <span class="translation">Cheese Pudding</span></li>
+          <li>Pudim de Leite <span class="translation">Milk Pudding</span></li>
+          <li>Sorvete <span class="translation">Ice Cream</span></li>
+          <li>Bolo de Queijo <span class="translation">Cheesecake</span></li>
+          <li>Bolos Sortidos <span class="translation">Assorted Cakes</span></li>
+        </ul>
+      </section>
     </div>
   </div>
 </section>
 
-<section class="menu-section" data-section-category="sopa">
+<section class="menu-sheet menu-drinks" data-section-category="drinks">
   <div class="container">
-    <div class="menu-layout">
-    <div class="menu-section-head"><h2>Sopa</h2><p>Soup</p></div>
-    <div>
-    <div class="menu-list single">
-      <div class="menu-list-row"><span class="name">Vegetable Soup</span><span class="price">$8.00</span></div>
-      <div class="menu-list-row"><span class="name">Canja<span class="translation">Chicken Soup</span></span><span class="price">$6.00</span></div>
-      <div class="menu-list-row"><span class="name">Sopa de Mariscos<span class="translation">Seafood Soup</span></span><span class="price">$14.50</span></div>
-    </div>
-    </div>
-    </div>
-  </div>
-</section>
-
-<section class="menu-section" data-section-category="de-terra">
-  <div class="container">
-    <div class="menu-layout">
-    <div class="menu-section-head"><h2>De Terra</h2><p>From the Land</p></div>
-    <div>
-    <div class="menu-list">
-      <div class="menu-list-row"><span class="name">Bife com Nata e Cogumelos<span class="translation">Steak in Mushroom Cream Sauce</span></span><span class="price">$18.00</span></div>
-      <div class="menu-list-row"><span class="name">Bife com Pimentos e Cebolada<span class="translation">Steak with Peppers &amp; Onions</span></span><span class="price">$16.00</span></div>
-      <div class="menu-list-row"><span class="name">Costuleta de Porco<span class="translation">Pork Chops</span></span><span class="price">$15.00</span></div>
-      <div class="menu-list-row"><span class="name">Bitoque<span class="translation">Steak &amp; Fried Egg</span></span><span class="price">$15.00</span></div>
-      <div class="menu-list-row"><span class="name">Bitoque Moçambique<span class="translation">Steak in Mozambique Sauce with Fried Egg</span></span><span class="price">$21.00 / $30.00</span></div>
-      <div class="menu-list-row"><span class="name">Frango Grelhado<span class="translation">Grilled Chicken</span></span><span class="price">$17.00</span></div>
-      <div class="menu-list-row"><span class="name">Peito de Galinha Grelhado<span class="translation">Grilled Chicken Breast</span></span><span class="price">$15.00</span></div>
-      <div class="menu-list-row"><span class="name">Peito de Galinha com Nata<span class="translation">Chicken Breast with Heavy Cream (+ Shrimp $4.00)</span></span><span class="price">$16.50</span></div>
-      <div class="menu-list-row"><span class="name">Asa de Galinha<span class="translation">Chicken Wing Entrée</span></span><span class="price">$10.00</span></div>
-    </div>
-    <p class="menu-note">All entrées come with rice, and your choice of salad or French fries. Substitutions can be made.</p>
-    </div>
-    </div>
-  </div>
-</section>
-
-<section class="menu-section" data-section-category="de-mar">
-  <div class="container">
-    <div class="menu-layout">
-    <div class="menu-section-head"><h2>De Mar</h2><p>From the Sea</p></div>
-    <div>
-    <div class="menu-list">
-      <div class="menu-list-row"><span class="name">Atum Grelhado<span class="translation">Grilled Tuna</span></span><span class="price">$16.00</span></div>
-      <div class="menu-list-row"><span class="name">Arroz de Mariscos<span class="translation">Seafood Rice</span></span><span class="price">$21.00 / $35.00</span></div>
-      <div class="menu-list-row"><span class="name">Atum Estofado<span class="translation">Stewed Tuna</span></span><span class="price">$15.00</span></div>
-      <div class="menu-list-row"><span class="name">Barriga de Atum<span class="translation">Tuna Belly</span></span><span class="price">$14.00</span></div>
-      <div class="menu-list-row"><span class="name">Bife de Atum com Camarão<span class="translation">Tuna Steak &amp; Shrimp</span></span><span class="price">$23.00</span></div>
-      <div class="menu-list-row"><span class="name">Camarão Grelhado<span class="translation">Grilled Shrimp</span></span><span class="price">$17.50</span></div>
-      <div class="menu-list-row"><span class="name">Camarão Frito com Coco<span class="translation">Coconut Shrimp</span></span><span class="price">$16.00</span></div>
-      <div class="menu-list-row"><span class="name">Camarão à Moçambique<span class="translation">Shrimp in Mozambique Sauce</span></span><span class="price">$18.00</span></div>
-      <div class="menu-list-row"><span class="name">Camarão e Polvo<span class="translation">Shrimp &amp; Octopus</span></span><span class="price">$33.00</span></div>
-      <div class="menu-list-row"><span class="name">Bife com Camarão e Rabo Lagosta<span class="translation">Steak, Shrimp &amp; Lobster Tail</span></span><span class="price">$40.00</span></div>
-      <div class="menu-list-row"><span class="name">Lagosta<span class="translation">Lobster</span></span><span class="price">Mkt. Price</span></div>
-      <div class="menu-list-row"><span class="name">Lagosta e Polvo<span class="translation">Lobster &amp; Octopus</span></span><span class="price">$33.00</span></div>
-      <div class="menu-list-row"><span class="name">Polvo Inteiro<span class="translation">Whole Octopus</span></span><span class="price">$19.00</span></div>
-      <div class="menu-list-row"><span class="name">Polvo Estofado<span class="translation">Stewed Octopus</span></span><span class="price">$19.00</span></div>
-      <div class="menu-list-row"><span class="name">Polvo Grelhado<span class="translation">Grilled Octopus</span></span><span class="price">$19.00</span></div>
-      <div class="menu-list-row"><span class="name">Garoupa<span class="translation">Grouper</span></span><span class="price">$20.00</span></div>
-      <div class="menu-list-row"><span class="name">Sargo<span class="translation">Bream</span></span><span class="price">$15.00</span></div>
-      <div class="menu-list-row"><span class="name">Talapia</span><span class="price">$14.00</span></div>
-      <div class="menu-list-row"><span class="name">Salmão Grelhado<span class="translation">Grilled Salmon</span></span><span class="price">$16.50</span></div>
-      <div class="menu-list-row"><span class="name">Salmão Moçambique<span class="translation">Salmon in Mozambique Sauce (+ Shrimp 1/2 | 1/1)</span></span><span class="price">$21.00 / $27.00</span></div>
-      <div class="menu-list-row"><span class="name">Goraz<span class="translation">Red Snapper</span></span><span class="price">$16.00</span></div>
-      <div class="menu-list-row"><span class="name">Goraz com Camarão<span class="translation">Red Snapper with Shrimp</span></span><span class="price">$20.00</span></div>
-      <div class="menu-list-row"><span class="name">Buzio Estofado<span class="translation">Stewed Conch</span></span><span class="price">$18.00</span></div>
-      <div class="menu-list-row"><span class="name">Bacalhau Grelhado<span class="translation">Grilled Cod Fish</span></span><span class="price">$20.00</span></div>
-      <div class="menu-list-row"><span class="name">Bacalhau Gomes Sá<span class="translation">Cod Fish in Gomes Sá Sauce</span></span><span class="price">$19.00</span></div>
-      <div class="menu-list-row"><span class="name">Bacalhau à Brás<span class="translation">Shredded Cod, Fried Potatoes &amp; Scrambled Eggs</span></span><span class="price">$22.00</span></div>
-      <div class="menu-list-row"><span class="name">Bacalhau com Todos<span class="translation">Cod Fish &amp; Vegetables</span></span><span class="price">$19.00</span></div>
-      <div class="menu-list-row"><span class="name">Bacalhau com Natas<span class="translation">Cod Fish in Cream Sauce</span></span><span class="price">$20.00</span></div>
-      <div class="menu-list-row"><span class="name">Bacalhau Sem Espinha<span class="translation">Boneless Cod Fish</span></span><span class="price">$22.00</span></div>
-      <div class="menu-list-row"><span class="name">Bacalhau Grande</span><span class="price">$40.00</span></div>
-    </div>
-    <p class="menu-note">All entrées come with rice, and your choice of salad or French fries. Substitutions can be made.</p>
-    </div>
-    </div>
-  </div>
-</section>
-
-<section class="menu-section" data-section-category="brunch">
-  <div class="container">
-    <div class="menu-layout">
-    <div class="menu-section-head"><h2>Brunch</h2></div>
-    <div>
-    <div class="menu-list single">
-      <div class="menu-list-row"><span class="name">Mimosa</span><span class="price">$22.00</span></div>
-      <div class="menu-list-row"><span class="name">Buffet</span><span class="price">$22.00</span></div>
-      <div class="menu-list-row"><span class="name">Kid's Buffet</span><span class="price">$22.00</span></div>
-    </div>
-    </div>
-    </div>
-  </div>
-</section>
-
-<section class="menu-section" data-section-category="desserts">
-  <div class="container">
-    <div class="menu-layout">
-    <div class="menu-section-head"><h2>Sobremesa</h2><p>Desserts — $5 each</p></div>
-    <div>
-    <ul class="dessert-list">
-      <li>Doce Papaya <span class="translation">Sweet Papaya</span></li>
-      <li>Doce Leite <span class="translation">Sweet Milk</span></li>
-      <li>Queijadinhas</li>
-      <li>Pudim de Queijo <span class="translation">Cheese Pudding</span></li>
-      <li>Pudim de Leite <span class="translation">Milk Pudding</span></li>
-      <li>Sorvete <span class="translation">Ice Cream</span></li>
-      <li>Bolo de Queijo <span class="translation">Cheesecake</span></li>
-      <li>Bolos Sortidos <span class="translation">Assorted Cakes</span></li>
-    </ul>
-    </div>
-    </div>
-  </div>
-</section>
-
-<section class="menu-section last" data-section-category="drinks">
-  <div class="container">
-    <div class="menu-layout">
-    <div class="menu-section-head"><h2>Drinks</h2></div>
-    <div>
-
-    <h3 class="menu-subheading">Vinhos / Wine</h3>
-    <div class="menu-list">
-      <div class="menu-list-row"><span class="name">Alamos</span><span class="price">$20.00</span></div>
-      <div class="menu-list-row"><span class="name">Coppola</span><span class="price">$28.00</span></div>
-      <div class="menu-list-row"><span class="name">19 Crime</span><span class="price">$23.00</span></div>
-      <div class="menu-list-row"><span class="name">Bogle</span><span class="price">$25.00</span></div>
-      <div class="menu-list-row"><span class="name">Bertenuda Moscato</span><span class="price">$25.00</span></div>
-      <div class="menu-list-row"><span class="name">Porta da Barca Pequeno</span><span class="price">$12.00</span></div>
-      <div class="menu-list-row"><span class="name">Porta da Barca Grande</span><span class="price">$25.00</span></div>
-      <div class="menu-list-row"><span class="name">Josh Vinho</span><span class="price">$40.00</span></div>
-      <div class="menu-list-row"><span class="name">J. Loir</span><span class="price">$28.00</span></div>
-      <div class="menu-list-row"><span class="name">Vinho Português Pequeno</span><span class="price">$12.00</span></div>
-      <div class="menu-list-row"><span class="name">Vinho Português Grande</span><span class="price">$40.00</span></div>
-      <div class="menu-list-row"><span class="name">Ménage à Trois</span><span class="price">$23.00</span></div>
-      <div class="menu-list-row"><span class="name">Apothic Inferno</span><span class="price">$35.00</span></div>
-      <div class="menu-list-row"><span class="name">Apothic</span><span class="price">$25.00</span></div>
-      <div class="menu-list-row"><span class="name">Vino Porto Shot</span><span class="price">$10.00</span></div>
-      <div class="menu-list-row"><span class="name">Belaire Champagne</span><span class="price">$75.00</span></div>
-      <div class="menu-list-row"><span class="name">Encosto de Perolizes</span><span class="price">$18.00</span></div>
-      <div class="menu-list-row"><span class="name">Tellu's Tawny</span><span class="price">$7.00</span></div>
-      <div class="menu-list-row"><span class="name">Beringer Bros</span><span class="price">$30.00</span></div>
-      <div class="menu-list-row"><span class="name">Quinta da Romaneira</span><span class="price">$40.00</span></div>
-      <div class="menu-list-row"><span class="name">19 Crime Reserva</span><span class="price">$35.00</span></div>
-      <div class="menu-list-row"><span class="name">Gold Label Reserva</span><span class="price">$45.00</span></div>
-      <div class="menu-list-row"><span class="name">Reserve Blue Label</span><span class="price">$40.00</span></div>
-      <div class="menu-list-row"><span class="name">Vinho Chã</span><span class="price">$35.00</span></div>
-      <div class="menu-list-row"><span class="name">Adega de Borba</span><span class="price">$25.00</span></div>
-      <div class="menu-list-row"><span class="name">Adega de Borba 2018</span><span class="price">$30.00</span></div>
-      <div class="menu-list-row"><span class="name">Medalla Real</span><span class="price">$35.00</span></div>
-      <div class="menu-list-row"><span class="name">Copo Vinho <span class="translation">Glass of Wine</span></span><span class="price">$10.00</span></div>
-      <div class="menu-list-row"><span class="name">Santola Pequeno</span><span class="price">$12.00</span></div>
-      <div class="menu-list-row"><span class="name">Santola Grande</span><span class="price">$22.00</span></div>
-      <div class="menu-list-row"><span class="name">Santa Cristina</span><span class="price">$25.00</span></div>
-      <div class="menu-list-row"><span class="name">Marquês de Borba</span><span class="price">$27.00</span></div>
-      <div class="menu-list-row"><span class="name">Chardonnay Vinho</span><span class="price">$20.00</span></div>
-      <div class="menu-list-row"><span class="name">Villa Antinori</span><span class="price">$30.00</span></div>
-    </div>
-
-    <h3 class="menu-subheading">Cervejas / Beers <span class="flat-price">$5 each</span></h3>
-    <ul class="dessert-list">
-      <li>Becks</li>
-      <li>Sagres</li>
-      <li>Super Bock</li>
-      <li>Heineken</li>
-      <li>Budweiser</li>
-      <li>Amstel Light</li>
-    </ul>
-
-    <h3 class="menu-subheading">Gazosas / Sodas</h3>
-    <div class="menu-list">
-      <div class="menu-list-row"><span class="name">Pepsi</span><span class="price">$3.00</span></div>
-      <div class="menu-list-row"><span class="name">Diet Pepsi</span><span class="price">$3.00</span></div>
-      <div class="menu-list-row"><span class="name">Mountain Dew</span><span class="price">$3.00</span></div>
-      <div class="menu-list-row"><span class="name">Sprite</span><span class="price">$3.00</span></div>
-      <div class="menu-list-row"><span class="name">Ginger Ale</span><span class="price">$3.00</span></div>
-      <div class="menu-list-row"><span class="name">Água <span class="translation">Water</span></span><span class="price">$2.00</span></div>
-      <div class="menu-list-row"><span class="name">Coca Cola</span><span class="price">$3.00</span></div>
-      <div class="menu-list-row"><span class="name">Castelo Water</span><span class="price">$2.50</span></div>
-      <div class="menu-list-row"><span class="name">Diet Coke</span><span class="price">$3.00</span></div>
-      <div class="menu-list-row"><span class="name">Red Bull</span><span class="price">$3.00</span></div>
-      <div class="menu-list-row"><span class="name">Sumol <span class="translation">Orange, Pineapple or Passion Fruit</span></span><span class="price">$3.00</span></div>
-    </div>
-
-    <h3 class="menu-subheading">After Dinner Drinks <span class="flat-price">$3 each</span></h3>
-    <ul class="dessert-list">
-      <li>Tea / Chá</li>
-      <li>Espresso</li>
-      <li>Galão <span class="translation">Coffee &amp; Milk</span></li>
-    </ul>
-
-    <h3 class="menu-subheading">Martinis <span class="flat-price">$15</span></h3>
-    <ul class="dessert-list">
-      <li>Blue Raspberry</li>
-      <li>Mango</li>
-      <li>Apple Cocktail</li>
-      <li>Watermelon</li>
-      <li>Cranberry Apple</li>
-    </ul>
-    <div class="menu-list single">
-      <div class="menu-list-row"><span class="name">Espresso Martini</span><span class="price">$14.00</span></div>
-    </div>
-
-    <h3 class="menu-subheading">Mix Drinks <span class="flat-price">$12</span></h3>
-    <div class="menu-list">
-      <div class="menu-list-row"><span class="name">Passion Fruit Heaven<span class="translation">Malibu, Passion Fruit Rum &amp; Passion Juice</span></span></div>
-      <div class="menu-list-row"><span class="name">Zamble<span class="translation">Dark/Light Rums, Crème de Noyaux, Triple Sec, OJ</span></span></div>
-      <div class="menu-list-row"><span class="name">Whiskey Sour<span class="translation">Whiskey, Lemon Juice</span></span></div>
-      <div class="menu-list-row"><span class="name">Grape Crush<span class="translation">Vodka, Chambord, Lemon Juice</span></span></div>
-      <div class="menu-list-row"><span class="name">Cristal Tequila Sunrise<span class="translation">Tequila, OJ &amp; Grenadine</span></span></div>
-      <div class="menu-list-row"><span class="name">Pearl Harbor<span class="translation">Vodka, Chambord, Cranberry Juice</span></span></div>
-      <div class="menu-list-row"><span class="name">Nervous Breakdown<span class="translation">Vodka, Chambord, Cranberry Juice</span></span></div>
-      <div class="menu-list-row"><span class="name">Banana Madness<span class="translation">Banana Rum, OJ &amp; Cranberry Juice</span></span></div>
-      <div class="menu-list-row"><span class="name">Cape Codder<span class="translation">Vodka &amp; Orange Juice</span></span></div>
-      <div class="menu-list-row"><span class="name">Blue Hawaiian<span class="translation">Rum, Blue Curaçao &amp; Pineapple Juice</span></span></div>
-      <div class="menu-list-row"><span class="name">Between the Sheets<span class="translation">Brandy, Rum, Triple Sec, Lemon Mix</span></span></div>
-      <div class="menu-list-row"><span class="name">Tootsie Roll<span class="translation">Orange Juice, Kahlua</span></span></div>
-      <div class="menu-list-row"><span class="name">White Russian<span class="translation">Vodka, Kahlua, Splash of Milk</span></span></div>
-      <div class="menu-list-row"><span class="name">Sex on the Beach<span class="translation">Peach Schnapps, Vodka, OJ &amp; Cranberry Juice</span></span></div>
-      <div class="menu-list-row"><span class="name">Long Island Iced Tea<span class="translation">Tequila, Rum, Triple Sec, Gin, Vodka, Lemon Mix, Splash of Cola</span></span><span class="price">$18.00</span></div>
-    </div>
-
-    <h3 class="menu-subheading">On the Rocks / Straight Up <span class="flat-price">$12</span></h3>
-    <div class="menu-list">
-      <div class="menu-list-row"><span class="name">Kamikaze<span class="translation">Vodka, Triple Sec, Rose's Lime Juice</span></span></div>
-      <div class="menu-list-row"><span class="name">Chocolate Covered Cherry<span class="translation">Chambord, Baileys</span></span></div>
-      <div class="menu-list-row"><span class="name">Butterball<span class="translation">Baileys, Butterscotch Schnapps, Goldschläger</span></span></div>
-      <div class="menu-list-row"><span class="name">Carrot Cake<span class="translation">Baileys, Butterscotch Schnapps, Goldschläger</span></span></div>
-      <div class="menu-list-row"><span class="name">B-52<span class="translation">Kahlua, Baileys, Grand Marnier</span></span></div>
-    </div>
-    </div>
+    <h2 class="visually-hidden">Drinks</h2>
+    <div class="menu-columns">
+      <div>
+        <h3 class="menu-title"><span class="script">Vinhos</span> <span class="menu-title-note">Wine</span></h3>
+        <ul class="menu-list two-up">
+          <li class="menu-list-row"><span class="name">Alamos</span><span class="price">$20.00</span></li>
+          <li class="menu-list-row"><span class="name">Coppola</span><span class="price">$28.00</span></li>
+          <li class="menu-list-row"><span class="name">19 Crime</span><span class="price">$23.00</span></li>
+          <li class="menu-list-row"><span class="name">Bogle</span><span class="price">$25.00</span></li>
+          <li class="menu-list-row"><span class="name">Bertenuda Moscato</span><span class="price">$25.00</span></li>
+          <li class="menu-list-row"><span class="name">Porta da Barca Pequeno</span><span class="price">$12.00</span></li>
+          <li class="menu-list-row"><span class="name">Porta da Barca Grande</span><span class="price">$18.00</span></li>
+          <li class="menu-list-row"><span class="name">Josh Vinho</span><span class="price">$40.00</span></li>
+          <li class="menu-list-row"><span class="name">J. Loir</span><span class="price">$28.00</span></li>
+          <li class="menu-list-row"><span class="name">Vinho Português Pequeno</span><span class="price">$12.00</span></li>
+          <li class="menu-list-row"><span class="name">Vinho Português Grande</span><span class="price">$18.00</span></li>
+          <li class="menu-list-row"><span class="name">Menage à Trois</span><span class="price">$23.00</span></li>
+          <li class="menu-list-row"><span class="name">Apothic Inferno</span><span class="price">$35.00</span></li>
+          <li class="menu-list-row"><span class="name">Apothic</span><span class="price">$25.00</span></li>
+          <li class="menu-list-row"><span class="name">Vino Porto Shot</span><span class="price">$10.00</span></li>
+          <li class="menu-list-row"><span class="name">Belaire Champagne</span><span class="price">$75.00</span></li>
+          <li class="menu-list-row"><span class="name">Encasto de Perolizes</span><span class="price">$18.00</span></li>
+          <li class="menu-list-row"><span class="name">Tellu’s Tawny</span><span class="price">$7.00</span></li>
+          <li class="menu-list-row"><span class="name">Beringer Bros</span><span class="price">$30.00</span></li>
+          <li class="menu-list-row"><span class="name">Quinta da Romaneira</span><span class="price">$40.00</span></li>
+          <li class="menu-list-row"><span class="name">19 Crime Reserva</span><span class="price">$35.00</span></li>
+          <li class="menu-list-row"><span class="name">Gold Label Reserva</span><span class="price">$45.00</span></li>
+          <li class="menu-list-row"><span class="name">Reserva Blue Label</span><span class="price">$40.00</span></li>
+          <li class="menu-list-row"><span class="name">Vinho Chã</span><span class="price">$35.00</span></li>
+          <li class="menu-list-row"><span class="name">Adega de Borba</span><span class="price">$25.00</span></li>
+          <li class="menu-list-row"><span class="name">Adega de Borba 2018</span><span class="price">$30.00</span></li>
+          <li class="menu-list-row"><span class="name">Medalla Real</span><span class="price">$35.00</span></li>
+          <li class="menu-list-row"><span class="name">Copo Vinho <span class="translation">Glass of Wine</span></span><span class="price">$10.00</span></li>
+          <li class="menu-list-row"><span class="name">Santola Pequeno</span><span class="price">$12.00</span></li>
+          <li class="menu-list-row"><span class="name">Santola Grande</span><span class="price">$22.00</span></li>
+          <li class="menu-list-row"><span class="name">Santa Cristina</span><span class="price">$25.00</span></li>
+          <li class="menu-list-row"><span class="name">Marquês de Borba</span><span class="price">$27.00</span></li>
+          <li class="menu-list-row"><span class="name">Chardonnay Vinho</span><span class="price">$20.00</span></li>
+          <li class="menu-list-row"><span class="name">Villa Antinori</span><span class="price">$30.00</span></li>
+        </ul>
+        <h3 class="menu-title"><span class="script">Cervejas</span> <span class="menu-title-note">Beers</span> <span class="flat-price">$5</span></h3>
+        <ul class="menu-inline">
+          <li>Becks</li>
+          <li>Sagres</li>
+          <li>Super Bock</li>
+          <li>Heineken</li>
+          <li>Budweiser</li>
+          <li>Amstel Light</li>
+        </ul>
+        <h3 class="menu-title"><span class="script">Gazosas</span> <span class="menu-title-note">Sodas</span></h3>
+        <ul class="menu-list two-up">
+          <li class="menu-list-row"><span class="name">Pepsi</span><span class="price">$3.00</span></li>
+          <li class="menu-list-row"><span class="name">Mountain Dew</span><span class="price">$3.00</span></li>
+          <li class="menu-list-row"><span class="name">Ginger Ale</span><span class="price">$3.00</span></li>
+          <li class="menu-list-row"><span class="name">Coca Cola</span><span class="price">$3.00</span></li>
+          <li class="menu-list-row"><span class="name">Diet Coke</span><span class="price">$3.00</span></li>
+          <li class="menu-list-row"><span class="name">Diet Pepsi</span><span class="price">$3.00</span></li>
+          <li class="menu-list-row"><span class="name">Sprite</span><span class="price">$3.00</span></li>
+          <li class="menu-list-row"><span class="name">Água <span class="translation">Water</span></span><span class="price">$2.00</span></li>
+          <li class="menu-list-row"><span class="name">Castelo Water</span><span class="price">$2.50</span></li>
+          <li class="menu-list-row"><span class="name">Red Bull</span><span class="price">$5.00</span></li>
+          <li class="menu-list-row"><span class="name">Sumol <span class="translation">Laranja, Ananas, Maracuja (Orange, Pineapple, Passion Fruit)</span></span><span class="price">$3.00</span></li>
+        </ul>
+        <h3 class="menu-title"><span class="script">After Dinner Drinks</span> <span class="flat-price">$3</span></h3>
+        <ul class="menu-inline">
+          <li>Chá <span class="translation">Tea</span></li>
+          <li>Espresso</li>
+          <li>Galão <span class="translation">Coffee &amp; Milk</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="menu-title"><span class="script">Martinis</span> <span class="flat-price">$15</span></h3>
+        <ul class="menu-inline">
+          <li>Blue Raspberry</li>
+          <li>Mango</li>
+          <li>Apple Cocktail</li>
+          <li>Watermelon</li>
+          <li>Cranberry Apple</li>
+        </ul>
+        <ul class="menu-list">
+          <li class="menu-list-row"><span class="name">Espresso Martini</span><span class="price">$14.00</span></li>
+        </ul>
+        <h3 class="menu-title"><span class="script">Mix Drinks</span> <span class="flat-price">$12</span></h3>
+        <ul class="menu-list">
+          <li class="menu-list-row"><span class="name">Passion Fruit Heaven <span class="translation">Malibu Passion Fruit Rum and Passion Juice</span></span></li>
+          <li class="menu-list-row"><span class="name">Zamble <span class="translation">Dark/Light Rums, Crème de Noyaux, Triple Sec, Orange Juice</span></span></li>
+          <li class="menu-list-row"><span class="name">Whiskey Sour <span class="translation">Whiskey, Lemon Juice</span></span></li>
+          <li class="menu-list-row"><span class="name">Grape Crush <span class="translation">Vodka, Chambord, Lemon Juice</span></span></li>
+          <li class="menu-list-row"><span class="name">Cristal Tequila Sunrise <span class="translation">Tequila, Orange Juice and Grenadine</span></span></li>
+          <li class="menu-list-row"><span class="name">Pearl Harbor <span class="translation">Vodka, Chambord, Cranberry Juice</span></span></li>
+          <li class="menu-list-row"><span class="name">Nervous Breakdown <span class="translation">Vodka, Chambord, Cranberry Juice</span></span></li>
+          <li class="menu-list-row"><span class="name">Banana Madness <span class="translation">Banana Rum, Orange and Cranberry Juice</span></span></li>
+          <li class="menu-list-row"><span class="name">Cape Codder <span class="translation">Vodka and Orange Juice</span></span></li>
+          <li class="menu-list-row"><span class="name">Blue Hawaiian <span class="translation">Rum, Blue Curaçao and Pineapple Juice</span></span></li>
+          <li class="menu-list-row"><span class="name">Between the Sheets <span class="translation">Brandy, Rum, Triple Sec, Lemon Mix</span></span></li>
+          <li class="menu-list-row"><span class="name">Tootsie Roll <span class="translation">Orange Juice, Kahlua</span></span></li>
+          <li class="menu-list-row"><span class="name">White Russian <span class="translation">Vodka, Kahlua, Splash of Milk</span></span></li>
+          <li class="menu-list-row"><span class="name">Long Island Iced Tea <span class="translation">Tequila, Rum, Triple Sec, Gin, Vodka, Lemon Mix, Splash of Cola</span></span><span class="price">$15.00</span></li>
+          <li class="menu-list-row"><span class="name">Sex on the Beach <span class="translation">Peach Schnapps, Vodka, Orange Juice and Cranberry Juice</span></span></li>
+        </ul>
+        <h3 class="menu-title"><span class="script">On the Rocks</span> <span class="menu-title-note">Straight Up</span> <span class="flat-price">$12</span></h3>
+        <ul class="menu-list">
+          <li class="menu-list-row"><span class="name">Kamikaze <span class="translation">Vodka, Triple Sec, Rose’s Lime Juice</span></span></li>
+          <li class="menu-list-row"><span class="name">Chocolate Covered Cherry <span class="translation">Chambord, Baileys</span></span></li>
+          <li class="menu-list-row"><span class="name">Butterball <span class="translation">Baileys, Butterscotch Schnapps, Goldschläger</span></span></li>
+          <li class="menu-list-row"><span class="name">Carrot Cake <span class="translation">Baileys, Butterscotch Schnapps, Goldschläger</span></span></li>
+          <li class="menu-list-row"><span class="name">B-52 <span class="translation">Kahlua, Baileys, Grand Marnier</span></span></li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>

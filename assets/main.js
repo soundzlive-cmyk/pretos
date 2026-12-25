@@ -151,6 +151,12 @@ if (filterPills.length) {
         const show = cat === 'all' || cat === sectionCat;
         section.style.display = show ? '' : 'none';
       });
+      // Menu page: one food section on its own fills the page; none hides the food sheet
+      const food = document.getElementById('menu-food');
+      if (food) {
+        food.style.display = cat === 'drinks' ? 'none' : '';
+        food.classList.toggle('one-section', cat !== 'all');
+      }
 
       // Item-based filtering (e.g. Photos page's flat grid)
       items.forEach(item => {
