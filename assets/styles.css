@@ -10,6 +10,8 @@
 html{scroll-behavior:smooth;}
 body{background:var(--black); color:var(--white); font:400 clamp(1rem,1.25vw,1.2rem)/1.45 var(--sans); font-stretch:90%; overflow-x:clip;}
 img{display:block; max-width:100%;}
+/* Every framed photo gets the same thick, whitewashed wood frame. */
+.menu-photos img,.gallery-grid a,#lightbox img,.featured-article img,.about-room,.about-owners,.tiles a,.inside{border:clamp(14px,1.9vw,28px) solid #ece6da; border-image:url(rustic-frame.webp) 64 stretch;}
 a{color:inherit; text-decoration:none;}
 :focus-visible{outline:3px solid var(--gold); outline-offset:4px; border-radius:4px;}
 .script{font-family:var(--script); font-weight:400; color:var(--gold); -webkit-text-stroke:.022em currentColor;}
@@ -105,7 +107,7 @@ body.inner{line-height:1.55;}
 /* Menu */
 .menu-favorites{padding-block:clamp(40px,5vw,72px) 32px;}
 .menu-photos{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin-top:24px;}
-.menu-photos img{display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; border:2px solid var(--gold-line); border-radius:12px;}
+.menu-photos img{display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover;}
 .menu-note{margin-top:18px; color:var(--soft); font-style:italic;}
 .filter-bar{position:sticky; top:0; z-index:500; background:var(--black); border-block:2px solid var(--gold-line);}
 .menu-filters{display:flex; gap:8px; padding-block:12px; overflow-x:auto; scrollbar-width:none;}
@@ -139,17 +141,17 @@ body.inner{line-height:1.55;}
 /* Gallery and photo viewer */
 .photo-grid-section{padding-block:24px clamp(48px,6vw,88px);}
 .gallery-grid{columns:3; column-gap:12px;}
-.gallery-grid a{display:block; break-inside:avoid; margin-bottom:12px; overflow:hidden; border:2px solid var(--gold-line); border-radius:12px; cursor:zoom-in; transition:border-color .2s;}
-.gallery-grid a:hover{border-color:var(--gold);}
+.gallery-grid a{display:block; break-inside:avoid; margin-bottom:12px; overflow:hidden; cursor:zoom-in; transition:filter .2s;}
+.gallery-grid a:hover{filter:brightness(1.12);}
 .gallery-grid img{width:100%; height:auto;}
 #lightbox{position:fixed; inset:0; z-index:3000; display:flex; align-items:center; justify-content:center; padding:64px 20px 32px; background:rgba(0,0,0,.94); opacity:0; visibility:hidden; transition:opacity .25s,visibility .25s;}
 #lightbox.open{opacity:1; visibility:visible; transition:opacity .25s;}
-#lightbox img{max-height:100%; border:2px solid var(--gold-line); border-radius:10px;}
+#lightbox img{max-height:100%;}
 #lightbox .modal-close{position:fixed; top:10px; right:14px;}
 
 /* News and events */
 .news-section{padding-block:clamp(40px,5vw,80px);}
-.featured-article{display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); overflow:hidden; background:var(--panel); border:2px solid var(--gold-line); border-radius:14px;}
+.featured-article{display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); overflow:hidden; background:var(--panel); border:2px solid var(--gold-line); }
 .featured-article img{width:100%; height:100%; min-height:280px; object-fit:cover;}
 .featured-card{align-self:center; padding:clamp(24px,3.6vw,52px);}
 .eyebrow{font-weight:600; color:var(--gold);}
@@ -184,8 +186,8 @@ body.inner{line-height:1.55;}
 .about-text p:first-child{font:600 clamp(1.6rem,2.7vw,2.5rem)/1.22 var(--serif); letter-spacing:-.015em; color:#fff;}
 .about-text .btn{margin-top:8px;}
 .about-image{position:relative; padding-bottom:32px;}
-.about-room{width:100%; aspect-ratio:4/5; object-fit:cover; border:3px solid var(--gold-line); border-radius:14px;}
-.about-owners{position:absolute; left:-26px; bottom:0; width:min(260px,58%); height:auto; border:4px solid var(--gold); border-radius:12px;}
+.about-room{width:100%; aspect-ratio:4/5; object-fit:cover;}
+.about-owners{position:absolute; left:-26px; bottom:0; width:min(260px,58%); height:auto; border-width:clamp(11px,1.2vw,18px); box-shadow:0 4px 18px rgba(0,0,0,.6);}
 
 /* Contact */
 .contact-section{padding-block:clamp(40px,5vw,80px);}
